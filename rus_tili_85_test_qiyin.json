@@ -1,0 +1,1410 @@
+{
+  "title": "Русский язык — Итоговый экзамен (85 сложных тестов с переводом и разбором)",
+  "source_document": "Вопросник по русскому языку (протокол № 1 от 27.08.2026)",
+  "difficulty": "hard",
+  "total_questions": 85,
+  "sections": [
+    {
+      "id": 1,
+      "name": "Язык и фонетика",
+      "range": "1-9"
+    },
+    {
+      "id": 2,
+      "name": "Части речи и числительные",
+      "range": "10-21"
+    },
+    {
+      "id": 3,
+      "name": "Пространство, время и смысловые отношения",
+      "range": "22-30"
+    },
+    {
+      "id": 4,
+      "name": "Практические задания",
+      "range": "31-40"
+    },
+    {
+      "id": 5,
+      "name": "Синтаксис, глаголы и научный стиль",
+      "range": "41-51"
+    },
+    {
+      "id": 6,
+      "name": "Риторика и члены предложения",
+      "range": "52-60"
+    },
+    {
+      "id": 7,
+      "name": "Грамматика и конструкции",
+      "range": "61-77"
+    },
+    {
+      "id": 8,
+      "name": "Перевод и итоговые упражнения",
+      "range": "78-85"
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Какие рабочие языки ООН вы знаете?",
+      "question": "Укажите верный перечень шести официальных и рабочих языков Генеральной Ассамблеи ООН (и рабочих языков Секретариата ООН):",
+      "options": {
+        "A": "Английский, арабский, португальский, китайский, русский и французский (Секретариат — английский и испанский).",
+        "B": "Английский, немецкий, испанский, китайский, русский и французский (Секретариат — английский и русский).",
+        "C": "Английский, арабский, испанский, японский, русский и французский (Секретариат — английский и французский).",
+        "D": "Английский, арабский, испанский, китайский, русский и французский (Секретариат — английский и французский)."
+      },
+      "correct_answer": "D",
+      "translation_uz": "BMT Bosh Assambleyasining oltita rasmiy va ishchi tili (hamda BMT Kotibiyatining ishchi tillari) to‘g‘ri ko‘rsatilgan qatorni toping.",
+      "explanation_uz": "BMT Bosh Assambleyasining 6 ta rasmiy va ishchi tili bor: ingliz, arab, ispan, xitoy, rus va fransuz. BMT Kotibiyatining ishchi tillari esa faqat ikkita: ingliz va fransuz. Nemis (немецкий), portugal (португальский) va yapon (японский) tillari BMTning rasmiy tillari ro‘yxatiga kirmaydi."
+    },
+    {
+      "id": 2,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Какой язык является государственным языком России?",
+      "question": "Какой язык является государственным языком Российской Федерации на всей её территории и какой статьёй Конституции РФ это закреплено?",
+      "options": {
+        "A": "Русский и английский языки — это установлено статьёй 68 Конституции Российской Федерации.",
+        "B": "Русский язык — это установлено статьёй 68 Конституции Российской Федерации.",
+        "C": "Русский язык — это установлено статьёй 26 Конституции Российской Федерации.",
+        "D": "Русский язык — это установлено статьёй 10 Конституции Российской Федерации."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Rossiya Federatsiyasining butun hududida qaysi til davlat tili hisoblanadi va bu RF Konstitutsiyasining qaysi moddasida belgilangan?",
+      "explanation_uz": "Rossiya Federatsiyasining davlat tili — rus tili. Bu norma Rossiya Konstitutsiyasining 68-moddasida mustahkamlangan. Ingliz tili davlat tili emas, 10- va 26-moddalar esa boshqa masalalarga (hokimiyatlar bo‘linishi va ona tilidan foydalanish huquqiga) tegishli."
+    },
+    {
+      "id": 3,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Что такое существительное?",
+      "question": "Выберите наиболее точное грамматическое определение имени существительного:",
+      "options": {
+        "A": "Самостоятельная часть речи, обозначающая признак предмета по действию и отвечающая на вопросы «какой?», «что делающий?».",
+        "B": "Самостоятельная часть речи, которая указывает на предмет, признак или количество, не называя их непосредственно.",
+        "C": "Служебная часть речи, обозначающая конкретный предмет и не изменяющаяся по падежам.",
+        "D": "Самостоятельная часть речи, обозначающая предмет в широком смысле, отвечающая на вопросы «кто?», «что?» и изменяющаяся по числам и падежам."
+      },
+      "correct_answer": "D",
+      "translation_uz": "Ot (имя существительное) so‘z turkumining eng aniq grammatik ta’rifini tanlang.",
+      "explanation_uz": "Ot — keng ma’noda predmetni (shaxs, narsa, hodisa, mavhum tushuncha: студент, книга, экономика, радость) bildiradigan, «кто?» (kim?) va «что?» (nima?) so‘roqlariga javob beradigan, son va kelishiklarda turlanadigan mustaqil so‘z turkumi. Predmetga nomini aytmasdan ishora qiladigan so‘z turkumi — olmosh (местоимение), harakat bo‘yicha belgini bildiradigani esa — sifatdosh (причастие)."
+    },
+    {
+      "id": 4,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Существительные мужского рода.",
+      "question": "Укажите ряд, в котором ВСЕ существительные относятся к мужскому роду:",
+      "options": {
+        "A": "тетрадь, словарь, стол, музей",
+        "B": "время, музей, дядя, словарь",
+        "C": "папа, мужчина, ночь, стол",
+        "D": "словарь, музей, папа, дядя"
+      },
+      "correct_answer": "D",
+      "translation_uz": "BARCHA otlar mujskoy rod (erkak jinsi)ga tegishli bo‘lgan qatorni ko‘rsating.",
+      "explanation_uz": "Mujskoy rod otlari «он, мой» so‘zlari bilan moslashadi. «Словарь» (-ь bilan tugasa ham — мой словарь), «музей» (-й), «папа» va «дядя» (-а, -я bilan tugasa ham jins ma’nosiga ko‘ra mujskoy rod). Boshqa qatorlardagi xatolar: «тетрадь» va «ночь» — jenskiy rod (моя тетрадь, моя ночь), «время» — sredniy rod (моё время)."
+    },
+    {
+      "id": 5,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Существительные женского рода.",
+      "question": "Укажите ряд, в котором ВСЕ существительные относятся к женскому роду:",
+      "options": {
+        "A": "тетрадь, имя, ночь, земля",
+        "B": "словарь, тетрадь, книга, земля",
+        "C": "тетрадь, ночь, книга, земля",
+        "D": "ночь, папа, книга, земля"
+      },
+      "correct_answer": "C",
+      "translation_uz": "BARCHA otlar jenskiy rod (ayol jinsi)ga tegishli bo‘lgan qatorni ko‘rsating.",
+      "explanation_uz": "Jenskiy rod otlari «она, моя» so‘zlari bilan birikadi va odatda -а, -я (книга, земля) yoki nol qo‘shimcha bilan -ь ga (тетрадь, ночь) tugaydi. Chalg‘ituvchi so‘zlar: «словарь» va «папа» — mujskoy rod, «имя» (-мя ga tugovchi ot) esa sredniy rod hisoblanadi."
+    },
+    {
+      "id": 6,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Существительные среднего рода.",
+      "question": "Укажите ряд, в котором ВСЕ существительные относятся к среднему роду:",
+      "options": {
+        "A": "время, имя, земля, ружьё",
+        "B": "окно, море, дядя, знамя",
+        "C": "море, ружьё, словарь, окно",
+        "D": "окно, море, время, знамя"
+      },
+      "correct_answer": "D",
+      "translation_uz": "BARCHA otlar sredniy rod (o‘rta jins)ga tegishli bo‘lgan qatorni ko‘rsating.",
+      "explanation_uz": "Sredniy rod otlari «оно, моё» so‘zlari bilan moslashadi. Odatda -о, -е, -ё (окно, море, ружьё) bilan tugaydi, shuningdek -мя bilan tugaydigan «время, имя, знамя» so‘zlari ham sredniy roddir. «Дядя» va «словарь» — mujskoy rod, «земля» — jenskiy rod."
+    },
+    {
+      "id": 7,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Сколько букв в русском алфавите?",
+      "question": "Сколько букв в современном русском алфавите и каков их точный состав?",
+      "options": {
+        "A": "32 буквы: 10 гласных, 20 согласных, мягкий знак (ь) и твёрдый знак (ъ).",
+        "B": "33 буквы: 10 гласных, 21 согласная, мягкий знак (ь) и твёрдый знак (ъ).",
+        "C": "33 буквы: 10 гласных, 22 согласные и мягкий знак (ь).",
+        "D": "33 буквы: 11 гласных, 20 согласных, мягкий знак (ь) и твёрдый знак (ъ)."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Zamonaviy rus alifbosida nechta harf bor va ularning aniq tarkibi qanday?",
+      "explanation_uz": "Rus alifbosida jami 33 ta harf mavjud: 10 ta unli (гласные: а, е, ё, и, о, у, ы, э, ю, я), 21 ta undosh (согласные) hamda tovush bildirmaydigan 2 ta belgi — yumshatish belgisi (ь) va ayirish/qattiqlik belgisi (ъ). Jami: 10 + 21 + 2 = 33."
+    },
+    {
+      "id": 8,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Фонетика русского языка. Какие согласные звуки всегда твёрдые?",
+      "question": "Какие согласные звуки русского языка в школьной классификации являются ВСЕГДА твёрдыми?",
+      "options": {
+        "A": "[ж], [ш], [ц]",
+        "B": "[ч], [ш], [ц]",
+        "C": "[ж], [ш], [щ]",
+        "D": "[ж], [ц], [й]"
+      },
+      "correct_answer": "A",
+      "translation_uz": "Rus tili fonetikasida qaysi undosh tovushlar DOIMO qattiq (всегда твёрдые) hisoblanadi?",
+      "explanation_uz": "Rus tilida [ж], [ш], [ц] undoshlari o‘zidan keyin и, е yoki ь harfi kelsa ham hech qachon yumshamaydi (masalan: жизнь, шина, цирк). E’tibor bering: [щ'], [ч'], [й'] esa aksincha — doimo yumshoq tovushlardir, shuning uchun boshqa variantlar noto‘g‘ri."
+    },
+    {
+      "id": 9,
+      "section_id": 1,
+      "section_name": "Язык и фонетика",
+      "original_topic": "Фонетика русского языка. Какие согласные звуки всегда мягкие?",
+      "question": "Какие согласные звуки русского языка являются ВСЕГДА мягкими?",
+      "options": {
+        "A": "[й'], [ч'], [ц']",
+        "B": "[й'], [ш'], [щ']",
+        "C": "[ж'], [ч'], [щ']",
+        "D": "[й'], [ч'], [щ']"
+      },
+      "correct_answer": "D",
+      "translation_uz": "Rus tili fonetikasida qaysi undosh tovushlar DOIMO yumshoq (всегда мягкие) hisoblanadi?",
+      "explanation_uz": "Rus tilida [й'], [ч'], [щ'] tovushlari har qanday holatda yumshoq talaffuz qilinadi (masalan: йод, чай, щука). Ko‘pchilik «ш» bilan «щ» ni yoki «ц» bilan «ч» ni adashtiradi: [ж], [ш], [ц] doim qattiq, [й'], [ч'], [щ'] esa doim yumshoq!"
+    },
+    {
+      "id": 10,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Что такое местоимение?",
+      "question": "Какое определение точно описывает местоимение как часть речи?",
+      "options": {
+        "A": "Самостоятельная часть речи, которая называет конкретный предмет и отвечает только на вопросы «кто?», «что?».",
+        "B": "Особая неизменяемая форма глагола, заменяющая основное действие добавочным.",
+        "C": "Самостоятельная часть речи, которая указывает на предмет, признак или количество, не называя их непосредственно.",
+        "D": "Служебная часть речи, связывающая однородные члены и части сложного предложения."
+      },
+      "correct_answer": "C",
+      "translation_uz": "Olmosh (местоимение) so‘z turkumiga aniq berilgan ta’rifni toping.",
+      "explanation_uz": "Olmosh — predmetni, belgini yoki miqdorni to‘g‘ridan-to‘g‘ri atamasdan, ularga ishora qiladigan mustaqil so‘z turkumi (masalan: я, ты, он, мы, мой, этот, кто, сколько). Predmetni bevosita ataydigan so‘z turkumi — ot, bog‘lovchi vazifasini bajaradigan yordamchi so‘z turkumi — soyuz, qo‘shimcha harakatni bildiradigani esa — ravishdosh (деепричастие)."
+    },
+    {
+      "id": 11,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Местоимение. (предложения с местоимениями).",
+      "question": "В каком варианте правильно выписаны ВСЕ местоимения из предложений: «Я учусь в университете. Это моя тетрадь. Мы готовимся к экзамену»?",
+      "options": {
+        "A": "я, моя, мы",
+        "B": "я, в, это, моя, мы, к",
+        "C": "я, это, тетрадь, мы",
+        "D": "я, это, моя, мы"
+      },
+      "correct_answer": "D",
+      "translation_uz": "«Я учусь в университете. Это моя тетрадь. Мы готовимся к экзамену» gaplaridagi BARCHA olmoshlar to‘g‘ri ko‘chirib yozilgan variantni toping.",
+      "explanation_uz": "Bu gaplarda 4 ta olmosh bor: «я» va «мы» (kishilik olmoshlari), «это» (ko‘rsatish olmoshi), «моя» (egalik olmoshi). Ko‘pincha «это» olmoshi tushirib qoldiriladi yoki «в», «к» predloglari hamda «тетрадь» oti xato ravishda olmoshga qo‘shib yuboriladi."
+    },
+    {
+      "id": 12,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Что такое прилагательное?",
+      "question": "Выберите верное определение имени прилагательного:",
+      "options": {
+        "A": "Самостоятельная часть речи, обозначающая признак предмета и отвечающая на вопросы «какой?», «какая?», «какое?», «какие?», «чей?».",
+        "B": "Самостоятельная часть речи, обозначающая порядок предметов при счёте и отвечающая на вопрос «который?».",
+        "C": "Самостоятельная часть речи, обозначающая признак действия и отвечающая на вопросы «как?», «где?», «когда?».",
+        "D": "Особая форма глагола, обозначающая признак предмета по действию и имеющая вид и время."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Sifat (имя прилагательное) so‘z turkumining to‘g‘ri ta’rifini tanlang.",
+      "explanation_uz": "Sifat — predmetning belgisini bildiradigan va «какой?, какая?, какое?, какие?, чей?» (qanday? kimning?) so‘roqlariga javob beradigan mustaqil so‘z turkumi (новый, умная, большое, мамин). Harakat belgisini ravish (наречие), harakatga bog‘liq belgini sifatdosh (причастие), tartibni esa tartib son (порядковое числительное) bildiradi."
+    },
+    {
+      "id": 13,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Согласование прилагательного в предложениях.",
+      "question": "В каком предложении полное прилагательное согласовано с существительным БЕЗ грамматических ошибок?",
+      "options": {
+        "A": "На семинаре мы подробно говорили о новой книгу и о большой экономическом проекте.",
+        "B": "На семинаре мы подробно говорили о новой книге и о большом экономическом проекте.",
+        "C": "На семинаре мы подробно говорили о новом книге и о большом экономическом проекте.",
+        "D": "На семинаре мы подробно говорили о новая книге и о большом экономическом проект."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Qaysi gapda to‘liq sifat ot bilan grammatik xatosiz moslashgan (согласование)?",
+      "explanation_uz": "To‘liq sifat ot bilan rod (jins), son va kelishikda moslashadi. «Книга» — jenskiy rod, birlik, Predlojniy padej (о чём? — о книге), shuning uchun sifat «новой» bo‘lishi kerak («новом» — mujskoy/sredniy rod, «книгу» — Vinitelniy padej). «Проект» — mujskoy rod, Predlojniy padej — «о большом экономическом проекте»."
+    },
+    {
+      "id": 14,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Что такое глагол?",
+      "question": "Какое утверждение верно характеризует глагол как часть речи?",
+      "options": {
+        "A": "Самостоятельная часть речи, обозначающая действие, но не имеющая категории вида и не изменяющаяся по временам.",
+        "B": "Самостоятельная часть речи, обозначающая действие или состояние; в начальной форме отвечает на вопросы «что делать?», «что сделать?», имеет вид и наклонение.",
+        "C": "Особая часть речи, обозначающая признак предмета по действию и изменяющаяся по падежам.",
+        "D": "Самостоятельная часть речи, обозначающая добавочное действие и отвечающая в начальной форме на вопросы «что делая?», «что сделав?»."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Fe’l (глагол) so‘z turkumiga to‘g‘ri tavsif berilgan variantni tanlang.",
+      "explanation_uz": "Fe’l — harakat yoki holatni bildiruvchi mustaqil so‘z turkumi; boshlang‘ich shaklda (infinitivda) «что делать?» (nima qilmoq?) va «что сделать?» (nima qilib bo‘lmoq?) so‘roqlariga javob beradi, tus (вид), mayl (наклонение) va aniqlik maylida zamon kategoriyalariga ega. «Что делая? что сделав?» — ravishdosh so‘roqlari."
+    },
+    {
+      "id": 15,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Использование глаголов в предложениях (совершенный и несовершенный вид).",
+      "question": "Укажите предложение, в котором употреблён глагол СОВЕРШЕННОГО вида:",
+      "options": {
+        "A": "Вчера вечером я наконец прочитал всю книгу до конца.",
+        "B": "Он долго решал эту трудную задачу перед экзаменом.",
+        "C": "Каждую неделю студент писал подробные заметки в тетрадь.",
+        "D": "Вчера весь вечер я внимательно читал интересную книгу."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Tugallangan tusdagi fe’l (глагол совершенного вида) ishlatilgan gapni ko‘rsating.",
+      "explanation_uz": "Hamma variant o‘tgan zamonda berilgani uchun chalg‘itishi mumkin! Lekin tugallangan tus (совершенный вид — «что сделать?») natijani, yakunlangan harakatni bildiradi: «прочитал» (o‘qib tugatdi). «Читал», «писал», «решал» esa jarayon va takrorlanishni bildiruvchi tugallanmagan tus (несовершенный вид — «что делать?») fe’llaridir."
+    },
+    {
+      "id": 16,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Что такое причастие?",
+      "question": "Выберите правильное определение причастия:",
+      "options": {
+        "A": "Особая форма глагола, обозначающая признак предмета по действию, сочетающая свойства глагола и прилагательного и отвечающая на вопрос «какой?».",
+        "B": "Самостоятельная часть речи, обозначающая постоянный качественный признак предмета вне связи с действием.",
+        "C": "Существительное, образованное от глагола и называющее отвлечённое действие или процесс.",
+        "D": "Неизменяемая особая форма глагола, обозначающая добавочное действие при основном и отвечающая на вопросы «что делая?», «что сделав?»."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Sifatdosh (причастие)ning to‘g‘ri ta’rifini tanlang.",
+      "explanation_uz": "Sifatdosh — predmetning harakatga bog‘liq belgisini bildiruvchi fe’lning maxsus shakli (masalan: читающий студент — o‘qiyotgan talaba, прочитанная книга — o‘qilgan kitob). U fe’l va sifat xususiyatlarini birlashtiradi va «какой?» so‘rog‘iga javob beradi. Qo‘shimcha harakatni bildiruvchi o‘zgarmas shakl — ravishdosh (деепричастие)."
+    },
+    {
+      "id": 17,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Определение причастия в предложении.",
+      "question": "В каком предложении выделенное слово является СТРАДАТЕЛЬНЫМ причастием прошедшего времени?",
+      "options": {
+        "A": "Студент, ЧИТАЮЩИЙ учебник, сидит у окна в библиотеке.",
+        "B": "ЗАКОНЧИВ сложную работу, студент спокойно пошёл домой.",
+        "C": "Отчёт, НАПИСАННЫЙ бухгалтером, уже лежит на столе директора.",
+        "D": "На ПИСЬМЕННОМ столе лежали чистые бланки и ручка."
+      },
+      "correct_answer": "C",
+      "translation_uz": "Qaysi gapda katta harflar bilan ajratilgan so‘z o‘tgan zamon majhul sifatdoshi (страдательное причастие прошедшего времени) hisoblanadi?",
+      "explanation_uz": "«Написанный» (yozilgan) — boshqa shaxs (buxgalter) tomonidan bajarilgan harakatni bildiruvchi o‘tgan zamon majhul sifatdoshi (-нн- qo‘shimchasi bilan). «Читающий» — hozirgi zamon aniq sifatdoshi (действительное причастие), «закончив» — ravishdosh (деепричастие), «письменном» esa oddiy sifat (прилагательное)."
+    },
+    {
+      "id": 18,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Что такое деепричастие?",
+      "question": "Укажите верную характеристику деепричастия:",
+      "options": {
+        "A": "Изменяемая особая форма глагола, которая согласуется с существительным в роде, числе и падеже и выступает определением.",
+        "B": "Неизменяемая особая форма глагола, обозначающая добавочное действие при основном, отвечающая на вопросы «что делая?», «что сделав?» и обычно выступающая обстоятельством.",
+        "C": "Особая форма глагола, которая изменяется по лицам и числам и всегда является главным сказуемым.",
+        "D": "Самостоятельная часть речи, отвечающая на вопрос «какой?» и обозначающая признак предмета."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Ravishdosh (деепричастие)ning to‘g‘ri tavsifini ko‘rsating.",
+      "explanation_uz": "Ravishdosh — turlanmaydigan va tuslanmaydigan (неизменяемая) fe’l shakli bo‘lib, asosiy harakat yonidagi qo‘shimcha harakatni bildiradi: «что делая?» (читая, улыбаясь), «что сделав?» (прочитав, закончив). Gapda odatda hol (обстоятельство) vazifasini bajaradi. Rod, son, kelishikda o‘zgarib aniqlovchi bo‘ladigan shakl — sifatdosh (причастие)."
+    },
+    {
+      "id": 19,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Определение деепричастия в предложении.",
+      "question": "Укажите предложение, в котором употреблено деепричастие СОВЕРШЕННОГО вида:",
+      "options": {
+        "A": "Читая новую книгу, она делала краткие заметки.",
+        "B": "Улыбаясь, преподаватель вошёл в аудиторию.",
+        "C": "Студент, прочитавший книгу, сразу вернул её в библиотеку.",
+        "D": "Закончив работу, студент пошёл домой."
+      },
+      "correct_answer": "D",
+      "translation_uz": "Tugallangan tusdagi ravishdosh (деепричастие совершенного вида) ishlatilgan gapni toping.",
+      "explanation_uz": "«Закончив» — «что сделав?» (ishni tugatib) so‘rog‘iga javob beruvchi tugallangan tus ravishdoshi. «Читая» (o‘qiyotib) va «улыбаясь» (jilmayib) — tugallanmagan tus («что делая?»). «Прочитавший» esa ravishdosh emas, balki sifatdosh (причастие — какой студент?)."
+    },
+    {
+      "id": 20,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Что такое числительное?",
+      "question": "Какое определение точно соответствует имени числительному?",
+      "options": {
+        "A": "Неизменяемая часть речи, обозначающая только целое количество предметов.",
+        "B": "Самостоятельная часть речи, обозначающая число, количество предметов или их порядок при счёте и отвечающая на вопросы «сколько?», «который по счёту?».",
+        "C": "Самостоятельная часть речи, к которой относятся любые слова с числовым значением, включая «пятёрка», «двойной», «удвоить».",
+        "D": "Самостоятельная часть речи, которая указывает на количество, но не называет его конкретно (например: «сколько», «несколько»)."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Son (имя числительное) so‘z turkumiga aniq mos keladigan ta’rifni toping.",
+      "explanation_uz": "Son — son-sanoqni, predmetlar miqdorini yoki sanoqdagi tartibini bildiruvchi mustaqil so‘z turkumi («сколько?» — пять, двадцать; «который по счёту?» — третий, пятнадцатый). Diqqat: «сколько, несколько» — olmosh, «пятёрка» — ot, «двойной» — sifat, «удвоить» — fe’l, sonlar esa kelishiklarda turlanadi."
+    },
+    {
+      "id": 21,
+      "section_id": 2,
+      "section_name": "Части речи и числительные",
+      "original_topic": "Правописание числительных по падежам.",
+      "question": "Укажите вариант, в котором ПРАВИЛЬНО образованы формы Творительного падежа числительного «двадцать три» и Родительного падежа числительного «двадцать третий»:",
+      "options": {
+        "A": "двадцатью тремя; двадцать третьего",
+        "B": "двадцать тремя; двадцати третьего",
+        "C": "двадцатью тремя; двадцати третьего",
+        "D": "двадцати тремя; двадцать третьего"
+      },
+      "correct_answer": "A",
+      "translation_uz": "«Двадцать три» sanoq sonining Tvoritelniy padej (kim/nima bilan?) va «двадцать третий» tartib sonining Roditelniy padej (kimning/nimaning?) shakllari TO‘G‘RI yasalgan variantni toping.",
+      "explanation_uz": "Muhim qoida: tarkibli SANOQ sonlarda (двадцать три) har bir so‘z turlanadi — «двадцатью тремя». Tarkibli TARTIB sonlarda (двадцать третий) esa faqat oxirgi so‘z turlanadi — «двадцать третьего» («двадцати третьего» deyish xato!)."
+    },
+    {
+      "id": 22,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Какие предлоги используются для определения пространственных отношений (место)?",
+      "question": "Укажите ряд, в котором ВСЕ предлоги выражают пространственные отношения со значением МЕСТА (вопрос «где?»):",
+      "options": {
+        "A": "около, возле, между, под, над",
+        "B": "в течение, во время, после, спустя, с... до...",
+        "C": "из, от, к, до, через",
+        "D": "благодаря, из-за, вследствие, для, ради"
+      },
+      "correct_answer": "A",
+      "translation_uz": "BARCHA predloglar makonning o‘rni (место — «где?» qayerda?) ma’nosini bildiradigan qatorni ko‘rsating.",
+      "explanation_uz": "«Около, возле, между, под, над» (yonida, orasida, ostida, ustida) — aniq joy (где?) predloglari. Birinchi noto‘g‘ri qator («из, от, к...») — yo‘nalish va chiqish nuqtasi (откуда? куда?), ikkinchisi («благодаря, из-за, для...») — sabab va maqsad, uchinchisi («в течение, во время...») esa vaqt predloglaridir."
+    },
+    {
+      "id": 23,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Какие наречия пространственных отношений вы знаете?",
+      "question": "Укажите ряд, в котором ВСЕ слова являются наречиями места (пространственных отношений):",
+      "options": {
+        "A": "сегодня, далеко, скоро, отсюда",
+        "B": "здесь, около, рядом, возле",
+        "C": "вчера, внизу, туда, рано",
+        "D": "здесь, вверху, направо, издалека"
+      },
+      "correct_answer": "D",
+      "translation_uz": "BARCHA so‘zlar o‘rin ravishlari (наречия места — где? куда? откуда?) bo‘lgan qatorni ko‘rsating.",
+      "explanation_uz": "«Здесь» (bu yerda — где?), «вверху» (yuqorida — где?), «направо» (o‘ngga — куда?), «издалека» (uzoqdan — откуда?) — hammasi o‘rin ravishlari. Boshqa qatorlardagi tuzoqlar: «вчера, рано, сегодня, скоро» — payt ravishlari; «около, возле» esa ravish emas, predloglardir!"
+    },
+    {
+      "id": 24,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Какие предлоги используются для определения временных отношений?",
+      "question": "В каком предложении выделенный предлог выражает именно ВРЕМЕННЫЕ отношения?",
+      "options": {
+        "A": "Мы отменили поездку в горы ИЗ-ЗА сильного снегопада.",
+        "B": "В ТЕЧЕНИЕ всего месяца студенты активно готовились к итоговому экзамену.",
+        "C": "Он пришёл в университетскую библиотеку ДЛЯ подготовки к докладу.",
+        "D": "Студент сидел ОКОЛО окна и повторял правила грамматики."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Qaysi gapda ajratilgan predlog aynan VAQT (временные) munosabatlarini ifodalaydi?",
+      "explanation_uz": "«В течение» (davomida) predlogi vaqt oralig‘ini bildiradi (как долго? — в течение месяца). «Около» — makon (o‘rin), «для» — maqsad (цель), «из-за» esa sabab (причина) predlogidir."
+    },
+    {
+      "id": 25,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Как указать приблизительное время?",
+      "question": "Укажите ряд, в котором ВСЕ выражения обозначают ПРИБЛИЗИТЕЛЬНОЕ время:",
+      "options": {
+        "A": "примерно к восьми, в четверть третьего, ровно в полдень, в пять часов",
+        "B": "около трёх часов, примерно в пять часов, часов в шесть, минут через десять",
+        "C": "около трёх часов, в шесть часов, ровно в восемь, без десяти три",
+        "D": "к восьми часам, ровно в девять, в половине третьего, в 14 часов 30 минут"
+      },
+      "correct_answer": "B",
+      "translation_uz": "BARCHA iboralar TAXMINIY vaqtni (приблизительное время) bildiradigan qatorni ko‘rsating.",
+      "explanation_uz": "Taxminiy vaqt «около, примерно, приблизительно» so‘zlari hamda so‘zlarning teskari tartibi orqali ifodalanadi: «в шесть часов» — aniq 6 da, lekin «часов в шесть» — taxminan 6 larda; «минут через десять» — taxminan 10 daqiqadan keyin. «К восьми часам» esa muddatni (srok) bildiradi, «ровно в девять», «в четверть третьего», «без десяти три» — aniq vaqt."
+    },
+    {
+      "id": 26,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Как указать точное время?",
+      "question": "Какому точному времени соответствуют выражения «в четверть третьего» и «без десяти три»?",
+      "options": {
+        "A": "2:15 и 2:50",
+        "B": "3:15 и 2:50",
+        "C": "2:45 и 2:50",
+        "D": "3:15 и 3:10"
+      },
+      "correct_answer": "A",
+      "translation_uz": "«В четверть третьего» va «без десяти три» iboralari qaysi aniq vaqtga to‘g‘ri keladi?",
+      "explanation_uz": "Rus tilida «четверть третьего» soat 2 dan o‘tib, 3-soatning choragi (15 daqiqasi) o‘tganini bildiradi — ya’ni 2:15 (3:15 emas!). «Без десяти три» esa soat 3 ga 10 daqiqa yetmaydi — ya’ni 2:50. Shunga o‘xshash, «в половине третьего» — 2:30."
+    },
+    {
+      "id": 27,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Какие наречия времени вы знаете?",
+      "question": "Укажите ряд, в котором ВСЕ слова являются наречиями времени:",
+      "options": {
+        "A": "скоро, издалека, иногда, часто",
+        "B": "утром, завтра, рядом, поздно",
+        "C": "вчера, после, сейчас, тогда",
+        "D": "недавно, вечером, всегда, скоро"
+      },
+      "correct_answer": "D",
+      "translation_uz": "BARCHA so‘zlar payt ravishlari (наречия времени — когда? как долго?) bo‘lgan qatorni ko‘rsating.",
+      "explanation_uz": "«Недавно» (yaqinda), «вечером» (kechqurun), «всегда» (doimo), «скоро» (tezda) — hammasi payt ravishlari. Boshqa qatorlardagi xatolar: «рядом» va «издалека» — o‘rin ravishlari, «после» esa bu yerda predlog (после занятий) sifatida chalg‘ituvchi bo‘lib kelgan."
+    },
+    {
+      "id": 28,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Какие конструкции целевых отношений вам известны?",
+      "question": "Укажите ряд, в котором ВСЕ языковые средства служат для выражения ЦЕЛЕВЫХ отношений (вопрос «зачем? с какой целью?»):",
+      "options": {
+        "A": "несмотря на + В.п., союзы «хотя», «несмотря на то что», «даже если»",
+        "B": "из-за + Р.п., благодаря + Д.п., союзы «потому что», «так как», «поскольку»",
+        "C": "для + Р.п., с целью + Р.п., инфинитив при глаголе движения, союзы «чтобы», «для того чтобы»",
+        "D": "при + П.п., союзы «если», «если бы», «при условии что»"
+      },
+      "correct_answer": "C",
+      "translation_uz": "BARCHA vositalar MAQSAD munosabatlarini (целевые отношения — nima maqsadda?) ifodalaydigan qatorni ko‘rsating.",
+      "explanation_uz": "Maqsad «для + Roditelniy padej» (для подготовки), «с целью + Roditelniy padej» (с целью проверки), infinitiv (пришёл учиться) va «чтобы, для того чтобы, с тем чтобы» bog‘lovchilari orqali beriladi. Boshqa qatorlar mos ravishda sabab, shart va to‘siqsizlik (уступка) vositalaridir."
+    },
+    {
+      "id": 29,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Конструкции причинно-следственных отношений.",
+      "question": "В каком предложении выражены отношения СЛЕДСТВИЯ (результат), а не причины?",
+      "options": {
+        "A": "Мы остались дома из-за сильного дождя.",
+        "B": "Поскольку начался сильный дождь, мы остались дома.",
+        "C": "Начался сильный дождь, так что мы остались дома.",
+        "D": "Мы остались дома, потому что начался сильный дождь."
+      },
+      "correct_answer": "C",
+      "translation_uz": "Qaysi gapda sabab (причина) emas, balki OQIBAT / NATIJA (следствие) munosabati ifodalangan?",
+      "explanation_uz": "Hamma 4 gapning umumiy mazmuni bir xil («yomg‘ir yog‘di, uyda qoldik»), lekin grammatik jihatdan farqi katta: «так что» (shuning uchun / natijada) — oqibat (следствие) bog‘lovchisi. «Потому что», «поскольку» va «из-за» esa sabab (причина)ni ko‘rsatadi."
+    },
+    {
+      "id": 30,
+      "section_id": 3,
+      "section_name": "Пространство, время и смысловые отношения",
+      "original_topic": "Конструкции условных и уступительных отношений.",
+      "question": "Выберите правильное распределение конструкций по значению (УСЛОВИЕ vs УСТУПКА):",
+      "options": {
+        "A": "Условие: если, хотя, при условии что; Уступка: потому что, так как, несмотря на то что.",
+        "B": "Условие: хотя, несмотря на то что, пусть; Уступка: если, если бы, при условии что.",
+        "C": "Условие: если, если бы, при условии что; Уступка: хотя, несмотря на то что, пусть.",
+        "D": "Условие: чтобы, для того чтобы, если; Уступка: так что, поэтому, пусть."
+      },
+      "correct_answer": "C",
+      "translation_uz": "Bog‘lovchilarning SHART (условие) va TO‘SIQSIZLIK (уступка) ma’nolariga ko‘ra to‘g‘ri taqsimlangan variantini tanlang.",
+      "explanation_uz": "Shart (при каком условии? — qanday shart bilan?): «если, если бы, при условии что». To‘siqsizlik (несмотря на что? — nimaga qaramasdan?): «хотя, несмотря на то что, пусть, пускай, даже если». Birinchi noto‘g‘ri variantda ularning o‘rni almashtirib qo‘yilgan."
+    },
+    {
+      "id": 31,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "Переведите на русский язык предложения.",
+      "question": "Выберите грамматически правильный перевод предложения: «Men universitetda o‘qiyman, bugun esa biz imtihonga tayyorlanamiz».",
+      "options": {
+        "A": "Я учусь в университете, а сегодня мы готовимся к экзамену.",
+        "B": "Я учу в университете, а сегодня мы готовим к экзамену.",
+        "C": "Я учусь в университете, а сегодня мы готовимся к экзамена.",
+        "D": "Я учусь в университет, но сегодня мы готовимся на экзамен."
+      },
+      "correct_answer": "A",
+      "translation_uz": "«Men universitetda o‘qiyman, bugun esa biz imtihonga tayyorlanamiz» gapining grammatik xatosiz ruscha tarjimasini tanlang.",
+      "explanation_uz": "«O‘qimoq» (talaba sifatida) — «учиться» («учусь», «учу» esa o‘qitmoq/yodlamoq), «tayyorlanmoq» — o‘zlik fe’li «готовиться» («готовимся») + «к» predlogi + Datelniy padej («к экзамену»). «В университет» (qayerga?), «на экзамен» va «к экзамена» — kelishik hamda predlog xatolari."
+    },
+    {
+      "id": 32,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "Дополните диалог словами.",
+      "question": "Дополните диалог в гостинице грамматически правильными словами: «— Чем могу вам помочь? — Я хотел бы ... номер. — На сколько человек? — На ... человек. — На какие даты? — ... 10 ... 12 декабря.»",
+      "options": {
+        "A": "бронировать / два / От ... до",
+        "B": "занять / две / С ... на",
+        "C": "забронировать / двух / С ... по",
+        "D": "забронировать / два / Из ... до"
+      },
+      "correct_answer": "C",
+      "translation_uz": "Mehmonxonadagi dialogni ma’no va grammatikaga mos so‘zlar bilan to‘ldiring.",
+      "explanation_uz": "1) Bir martalik natija uchun tugallangan tus kerak: «хотел бы забронировать» (band qilmoqchi edim). 2) «На двух человек» — jonli ot bilan Vinitelniy padejda «двух» ishlatiladi («на два человек» xato). 3) Sanalar oralig‘i odatda «с 10 по 12 декабря» (10-dekabrdan 12-dekabrgacha) shaklida aytiladi."
+    },
+    {
+      "id": 33,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "Найдите предложение, в котором есть следующая информация: «Откуда кто приехал (прибыл, вернулся)».",
+      "question": "Найдите предложение, которое сообщает, ОТКУДА кто-либо приехал или вернулся, и построено БЕЗ грамматических ошибок:",
+      "options": {
+        "A": "Студент находится на работе, а его друг живёт в Самарканде.",
+        "B": "Студент поехал на работу, а его друг отправился в Самарканд.",
+        "C": "Студент вернулся с работы, а его друг приехал из Самарканда.",
+        "D": "Студент вернулся из работы, а его друг приехал с Самарканда."
+      },
+      "correct_answer": "C",
+      "translation_uz": "Kimdir QAYERDAN (откуда?) kelgani yoki qaytgani haqida xabar beradigan va grammatik xatosiz tuzilgan gapni toping.",
+      "explanation_uz": "«Откуда?» (qayerdan?) savoliga «из, с, от» predloglari + Roditelniy padej javob beradi. Bunda juftlik qoidasi muhim: «на работу -> с работы» («из работы» xato!), «в Самарканд -> из Самарканда» («с Самарканда» xato!). Qolgan ikki gap esa «куда?» (qayerga?) va «где?» (qayerda?) savollariga javob beradi."
+    },
+    {
+      "id": 34,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "Укажите строку, где есть сложноподчиненное предложение с придаточным причины.",
+      "question": "Укажите именно СЛОЖНОПОДЧИНЁННОЕ предложение с придаточным ПРИЧИНЫ:",
+      "options": {
+        "A": "Мы не пошли на прогулку, поскольку начался сильный дождь.",
+        "B": "Если начнётся сильный дождь, мы не пойдём на прогулку.",
+        "C": "Начался сильный дождь, так что мы не пошли на прогулку.",
+        "D": "Мы не пошли на прогулку из-за сильного дождя."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Aynan sabab ergash gapli qo‘shma gap (СПП с придаточным причины) berilgan qatorni ko‘rsating.",
+      "explanation_uz": "Bu yerda ikkita kuchli tuzoq bor: «Мы не пошли на прогулку из-за сильного дождя» — sabab ma’nosi bor, lekin u qo‘shma gap emas, SODDA gap! «...так что мы не пошли...» — oqibat (следствие) ergash gapi. «Если...» — shart ergash gapi. To‘g‘ri javobda «поскольку» sabab bog‘lovchisi bor va ikkita grammatik asos mavjud."
+    },
+    {
+      "id": 35,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "Определите тип придаточного в составе сложноподчинённого предложения: Бывают минуты, когда хочется повалиться на пол и спать. (А.Чехов)",
+      "question": "Определите тип придаточного в предложении А. Чехова: «Бывают минуты, когда хочется повалиться на пол и спать».",
+      "options": {
+        "A": "Придаточное изъяснительное.",
+        "B": "Придаточное определительное (с оттенком времени).",
+        "C": "Придаточное причины.",
+        "D": "Придаточное времени."
+      },
+      "correct_answer": "B",
+      "translation_uz": "A. Chexovning «Бывают минуты, когда хочется повалиться на пол и спать» («Polga yiqilib uxlaging keladigan daqiqalar bo‘ladi») gapidagi ergash gap turini aniqlang.",
+      "explanation_uz": "Eng mashhur imtihon tuzog‘i! Gapda «когда» so‘zi bo‘lgani uchun ko‘pchilik uni payt ergash gapi (придаточное времени) deb o‘ylaydi. Lekin ergash gap fe’lga emas, «минуты» otiga bog‘langan: минуты какие? (qanday daqiqalar?) — когда хочется спать («когда» ni «в которые» bilan almashtirish mumkin). Shuning uchun bu — aniqlovchi ergash gap (придаточное определительное)."
+    },
+    {
+      "id": 36,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "Укажите правильный перевод слов, например «посредник»",
+      "question": "Укажите точный перевод делового и экономического термина «посредник» на узбекский язык:",
+      "options": {
+        "A": "vositachi",
+        "B": "kafil",
+        "C": "hamkor",
+        "D": "buyurtmachi"
+      },
+      "correct_answer": "A",
+      "translation_uz": "«Посредник» iqtisodiy atamasining o‘zbek tiliga aniq tarjimasini ko‘rsating.",
+      "explanation_uz": "«Посредник» — vositachi (ikki tomon — masalan, xaridor va sotuvchi o‘rtasida kelishuvga yordam beruvchi shaxs yoki tashkilot, masalan broker). Boshqa variantlar: hamkor — «партнёр», buyurtmachi — «заказчик», kafil — «поручитель»."
+    },
+    {
+      "id": 37,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "Найдите предложение, выражающее условные отношения",
+      "question": "Найдите предложение, выражающее УСЛОВНЫЕ отношения:",
+      "options": {
+        "A": "Хотя задания были сложными, мы успешно сдали экзамен.",
+        "B": "Мы систематически занимались, чтобы успешно сдать экзамен.",
+        "C": "Мы успешно сдали экзамен, так как систематически занимались.",
+        "D": "Если мы будем систематически заниматься, то успешно сдадим экзамен."
+      },
+      "correct_answer": "D",
+      "translation_uz": "SHART munosabatlarini (условные отношения) ifodalovchi gapni toping.",
+      "explanation_uz": "«Если... (то)» bog‘lovchisi bosh gapdagi harakat qaysi shart bajarilganda amalga oshishini ko‘rsatadi («Agar muntazam shug‘ullansak, imtihonni muvaffaqiyatli topshiramiz»). «Хотя» — to‘siqsizlik (уступка), «чтобы» — maqsad (цель), «так как» — sabab (причина)."
+    },
+    {
+      "id": 38,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "На какой вопрос отвечают предложения, выражающие условные отношения?",
+      "question": "На какой вопрос отвечают придаточные предложения, выражающие условные отношения?",
+      "options": {
+        "A": "Несмотря на что?",
+        "B": "По какой причине?",
+        "C": "С какой целью?",
+        "D": "При каком условии?"
+      },
+      "correct_answer": "D",
+      "translation_uz": "Shart munosabatlarini ifodalovchi ergash gaplar qanday so‘roqqa javob beradi?",
+      "explanation_uz": "Shart ergash gaplari «при каком условии?» (qanday shart bilan?) so‘rog‘iga javob beradi. Masalan: «Поедем за город (при каком условии?) — если будет хорошая погода». Qolgan so‘roqlar: «несмотря на что?» — to‘siqsizlik, «по какой причине?» — sabab, «с какой целью?» — maqsad."
+    },
+    {
+      "id": 39,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "К какой части речи относится это определение: « … и отвечает на вопросы:…»",
+      "question": "К какой части речи относится следующее определение: «...обозначает признак предмета по действию и отвечает на вопросы: какой? какая? какое? какие?»",
+      "options": {
+        "A": "Деепричастие",
+        "B": "Имя прилагательное",
+        "C": "Причастие",
+        "D": "Наречие"
+      },
+      "correct_answer": "C",
+      "translation_uz": "«...predmetning harakatga ko‘ra belgisini bildiradi va какой? какая? какое? какие? so‘roqlariga javob beradi» degan ta’rif qaysi so‘z turkumiga (fe’l shakliga) tegishli?",
+      "explanation_uz": "E’tibor bering: faqat «признак предмета» desa — sifat (прилагательное) bo‘lar edi, lekin «признак предмета ПО ДЕЙСТВИЮ» (harakat bo‘yicha belgi) deyilgani uchun bu — sifatdosh (причастие). Ravishdosh (деепричастие) «что делая? что сделав?», ravish (наречие) esa «как? где? когда?» so‘roqlariga javob beradi."
+    },
+    {
+      "id": 40,
+      "section_id": 4,
+      "section_name": "Практические задания",
+      "original_topic": "Определите вид отношений: «… - и отвечают на вопросы…»",
+      "question": "Определите вид смысловых отношений по описанию: «Выражают противопоставление реального действия ожидаемому результату и отвечают на вопрос: несмотря на что?»",
+      "options": {
+        "A": "Целевые отношения",
+        "B": "Причинные отношения",
+        "C": "Уступительные отношения",
+        "D": "Условные отношения"
+      },
+      "correct_answer": "C",
+      "translation_uz": "«Haqiqiy harakatning kutilgan natijaga zidligini bildiradi va несмотря на что? (nimaga qaramasdan?) so‘rog‘iga javob beradi» degan ta’rifga ko‘ra ma’no munosabati turini aniqlang.",
+      "explanation_uz": "«Несмотря на что?» so‘rog‘i to‘siqsizlik munosabatlari (уступительные отношения)ga tegishli (masalan: «Хотя было трудно, мы справились»). Qolganlari: shart — «при каком условии?», sabab — «почему?», maqsad — «зачем?»."
+    },
+    {
+      "id": 41,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Согласованные определения",
+      "question": "Укажите ряд, в котором ВСЕ словосочетания содержат СОГЛАСОВАННЫЕ определения:",
+      "options": {
+        "A": "книга студента, дом из кирпича, платье в клетку, желание учиться",
+        "B": "новая книга, дом из кирпича, мой учебник, первый урок",
+        "C": "прочитанная статья, книга студента, платье в клетку, второй урок",
+        "D": "новая книга, прочитанная статья, мой учебник, первый урок"
+      },
+      "correct_answer": "D",
+      "translation_uz": "BARCHA so‘z birikmalarida MOSLASHGAN aniqlovchilar (согласованные определения) bor qatorni ko‘rsating.",
+      "explanation_uz": "Moslashgan aniqlovchi (согласованное определение) bosh so‘z bilan rod, son va kelishikda birga o‘zgaradi (новая книга — о новой книге, первый урок — о первом уроке). U sifat, sifatdosh, olmosh yoki tartib son bilan ifodalanadi. «Книга студента», «дом из кирпича», «платье в клетку», «желание учиться» birikmalarida esa aniqlovchi o‘zgarmaydi — ular moslashmagan (несогласованные)."
+    },
+    {
+      "id": 42,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Несогласованные определения",
+      "question": "В каком предложении выделенное сочетание содержит НЕСОГЛАСОВАННОЕ определение?",
+      "options": {
+        "A": "На кафедре обсуждали новую «книгу студента» по международной экономике.",
+        "B": "«Прочитанная книга» помогла мне подготовиться к семинару.",
+        "C": "Я внимательно прочитал «интересную статью» о мировой торговле.",
+        "D": "«Мой учебник» остался на парте в третьей аудитории."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Qaysi gapda qo‘shtirnoq ichidagi birikmada MOSLASHMAGAN aniqlovchi (несогласованное определение) mavjud?",
+      "explanation_uz": "«Книгу студента» (kimning kitobi? — talabaning) birikmasida «студента» so‘zi boshqaruv (управление) orqali bog‘langan: «книга» so‘zi kelishikda o‘zgarsa ham «студента» o‘zgarmaydi (книга студента — о книге студента). Qolgan variantlardagi «интересную», «прочитанная», «мой» — moslashgan aniqlovchilar."
+    },
+    {
+      "id": 43,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Определительные отношения в сложном предложении.",
+      "question": "Укажите сложноподчинённое предложение с ОПРЕДЕЛИТЕЛЬНЫМИ отношениями:",
+      "options": {
+        "A": "Я закрыл книгу, когда в аудиторию вошёл преподаватель.",
+        "B": "Я прочитал книгу, которую ты мне подарил на день рождения.",
+        "C": "Я точно знаю, что ты прочитал эту книгу вчера вечером.",
+        "D": "Я взял эту книгу в библиотеке, чтобы подготовиться к экзамену."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Aniqlovchi munosabatlari (определительные отношения) ifodalangan ergash gapli qo‘shma gapni ko‘rsating.",
+      "explanation_uz": "Aniqlovchi ergash gap bosh gapdagi otga tavsif beradi va «какой?» so‘rog‘iga javob beradi: «книгу какую? — которую ты мне подарил». Bog‘lovchi so‘z — «который». Qolganlari: «что ты прочитал» — to‘ldiruvchi/izohlovchi (изъяснительное), «чтобы подготовиться» — maqsad, «когда вошёл» — payt."
+    },
+    {
+      "id": 44,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Выражение соединения, сопоставления и противопоставления в предложениях. (союзы)",
+      "question": "В каком предложении союз «да» выражает ПРОТИВОПОСТАВЛЕНИЕ (равен по значению союзу «но»), а не соединение (равен «и»)?",
+      "options": {
+        "A": "Вечером в парке было тихо да спокойно.",
+        "B": "Студент сидел в читальном зале да внимательно выписывал термины.",
+        "C": "В аудитории после пары остались лишь преподаватель да два студента.",
+        "D": "Задание казалось простым, да времени на его выполнение не хватило."
+      },
+      "correct_answer": "D",
+      "translation_uz": "Qaysi gapda «да» bog‘lovchisi biriktirish («и» — va) ma’nosida emas, balki ZIDLASH («но» — lekin) ma’nosida kelgan?",
+      "explanation_uz": "Rus tilida «да» bog‘lovchisi ikki xil vazifada keladi: 1) «да (= и)» — biriktirish (преподаватель и два студента, тихо и спокойно); 2) «да (= но)» — zidlash/qarama-qarshi qo‘yish. Birinchi javobda «да» o‘rniga «но» qo‘yish mumkin: «Topshiriq oson ko‘rindi, LEKIN unga vaqt yetmadi»."
+    },
+    {
+      "id": 45,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Выражение сопоставления явлений",
+      "question": "Укажите предложение, в котором выражено именно СОПОСТАВЛЕНИЕ двух явлений:",
+      "options": {
+        "A": "В крупном городе много транспорта, тогда как в селе движение значительно спокойнее.",
+        "B": "В крупном городе строят новые развязки, чтобы уменьшить пробки на дорогах.",
+        "C": "В крупном городе много транспорта, хотя общественные маршруты постоянно расширяются.",
+        "D": "В крупном городе много транспорта, поэтому на дорогах часто бывают пробки."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Aynan ikki hodisani QIYOSLASH / CHOG‘ISHTIRISH (сопоставление) ifodalangan gapni ko‘rsating.",
+      "explanation_uz": "Qiyoslash (сопоставление) ikki hodisaning farqi yoki o‘xshashligini ko‘rsatadi va «а, тогда как, в то время как, так же как и» vositalari bilan beriladi («Shaharda transport ko‘p, HOLBUKI qishloqda harakat tinchroq»). «Поэтому» — oqibat, «чтобы» — maqsad, «хотя» — to‘siqsizlik."
+    },
+    {
+      "id": 46,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Глагол (предложения с глаголами времени).",
+      "question": "Какое утверждение о временах глагола в русском языке является грамматически ВЕРНЫМ?",
+      "options": {
+        "A": "Настоящее время образуется только от глаголов совершенного вида, а прошедшее — от несовершенного.",
+        "B": "Глаголы в русском языке изменяются по временам во всех наклонениях, включая повелительное.",
+        "C": "Глаголы совершенного вида имеют составное будущее время (например: «буду прочитать»).",
+        "D": "В изъявительном наклонении есть три времени (настоящее, прошедшее, будущее), причём настоящее время образуется только от глаголов несовершенного вида."
+      },
+      "correct_answer": "D",
+      "translation_uz": "Rus tilidagi fe’l zamonlari haqidagi qaysi fikr grammatik jihatdan TO‘G‘RI?",
+      "explanation_uz": "Aniqlik maylida 3 ta zamon bor: hozirgi (я читаю), o‘tgan (я читал), kelasi (я буду читать / я прочитаю). Muhim qoida: hozirgi zamon FAQAT tugallanmagan tus (несовершенный вид) fe’llarida bo‘ladi; tugallangan tus fe’llarida (прочитать) kelasi zamon sodda bo‘ladi («прочитаю», «буду прочитать» deyish qo‘pol xato!). Buyruq maylida zamon yo‘q."
+    },
+    {
+      "id": 47,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Глаголы движения (предложения с глаголами движения).",
+      "question": "В каком предложении глаголы движения употреблены ПРАВИЛЬНО с точки зрения направленности и повторяемости?",
+      "options": {
+        "A": "Каждое лето наша семья едет отдыхать в Самарканд.",
+        "B": "Сейчас я иду в университет пешком, хотя обычно каждый день езжу туда на метро.",
+        "C": "Посмотри в окно: прямо сейчас поезд ездит на юг.",
+        "D": "Сейчас я хожу в университет пешком, а каждый день иду туда на лекции."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Qaysi gapda harakat fe’llari (глаголы движения) yo‘nalish va takrorlanish qoidasiga ko‘ra TO‘G‘RI ishlatilgan?",
+      "explanation_uz": "«Идти / ехать» — ayni paytdagi bir yo‘nalishli harakat (сейчас я иду — hozir ketyapman). «Ходить / ездить» — takrorlanuvchi, odatiy yoki har tarafga bo‘lgan harakat (каждый день езжу — har kuni borib-kelaman). Shuning uchun «сейчас хожу», «каждый день иду», «каждое лето едет», «прямо сейчас ездит» shakllari xatodir."
+    },
+    {
+      "id": 48,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Жанры научного стиля.",
+      "question": "Укажите ряд, в котором ВСЕ перечисленные жанры относятся к научному стилю речи:",
+      "options": {
+        "A": "научная статья, фельетон, доклад, интервью, реферат",
+        "B": "монография, диссертация, тезисы, аннотация, рецензия",
+        "C": "аннотация, новелла, лекция, очерк, рассказ",
+        "D": "учебник, доверенность, протокол, монография, справка"
+      },
+      "correct_answer": "B",
+      "translation_uz": "BARCHA sanab o‘tilgan janrlar ILMIY USLUB (научный стиль)ga tegishli bo‘lgan qatorni ko‘rsating.",
+      "explanation_uz": "Ilmiy uslub janrlariga ilmiy maqola, monografiya, dissertatsiya, ilmiy ma’ruza (доклад), tezislar, darslik, ma’ruza (лекция), referat, annotatsiya, taqriz (рецензия) va otziv kiradi. Boshqa qatorlardagi ortiqcha janrlar: фельетон, интервью, очерк (publitsistik), доверенность, протокол, справка (rasmiy-idoraviy), новелла, рассказ (badiiy)."
+    },
+    {
+      "id": 49,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Что такое аннотация?",
+      "question": "Выберите наиболее точное определение аннотации:",
+      "options": {
+        "A": "Алфавитный список всех источников и цитат, использованных автором в конце исследования.",
+        "B": "Подробный критический анализ научной работы с обязательным разбором её недостатков и выставлением оценки.",
+        "C": "Краткое описание содержания и назначения статьи или книги (тема, цель, основные результаты) без подробного пересказа всего текста.",
+        "D": "Механическое сокращение исходного текста путём переписывания первого и последнего абзацев."
+      },
+      "correct_answer": "C",
+      "translation_uz": "Annotatsiya (аннотация)ning eng aniq ta’rifini tanlang.",
+      "explanation_uz": "Annotatsiya — maqola, kitob yoki ilmiy ishning mavzusi, maqsadi va asosiy natijalari haqida matnni to‘liq qayta hikoya qilmasdan beriladigan qisqa ma’lumot. Kamchiliklarni tahlil qilib baho berish esa taqriz/otziv (отзыв/рецензия) vazifasidir."
+    },
+    {
+      "id": 50,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Что такое отзыв?",
+      "question": "Чем научный отзыв принципиально отличается от аннотации?",
+      "options": {
+        "A": "Отзыв бывает только устным, тогда как аннотация всегда оформляется письменно.",
+        "B": "Отзыв пишет исключительно сам автор исследования, а аннотацию — научный руководитель.",
+        "C": "Аннотация всегда содержит строгую критику работы, а отзыв — только нейтральный пересказ.",
+        "D": "Отзыв содержит оценочное суждение (указывает достоинства, возможные недостатки и итоговую оценку), а аннотация лишь кратко информирует о содержании."
+      },
+      "correct_answer": "D",
+      "translation_uz": "Ilmiy otziv (taqriz/fikr-mulohaza) annotatsiyadan nimasi bilan tubdan farq qiladi?",
+      "explanation_uz": "Otziv — asar, maqola yoki chiqish haqidagi og‘zaki yoki yozma fikr bo‘lib, uning asosiy belgisi baholash (оценочное суждение: yutuqlari, kamchiliklari va yakuniy xulosa) mavjudligidir. Annotatsiyada esa baho yoki maqtov bo‘lmaydi, faqat xolis ma’lumot beriladi."
+    },
+    {
+      "id": 51,
+      "section_id": 5,
+      "section_name": "Синтаксис, глаголы и научный стиль",
+      "original_topic": "Отглагольные существительные",
+      "question": "Укажите ряд, в котором ВСЕ слова являются отглагольными существительными:",
+      "options": {
+        "A": "быстрота, белизна, доброта, новизна, тишина",
+        "B": "читающий, изученный, решающий, проверенный, строящий",
+        "C": "чтение, изучение, решение, проверка, строительство",
+        "D": "читать, изучение, решать, проверка, строить"
+      },
+      "correct_answer": "C",
+      "translation_uz": "BARCHA so‘zlar fe’ldan yasalgan otlar (отглагольные существительные) bo‘lgan qatorni ko‘rsating.",
+      "explanation_uz": "Fe’ldan yasalgan otlar harakat, jarayon yoki natijaning nomini bildiradi: читать -> чтение, изучать -> изучение, решать -> решение, проверять -> проверка, строить -> строительство. Chalg‘ituvchilar: «читать, решать, строить» — fe’lning o‘zi; «читающий, изученный...» — sifatdoshlar; «быстрота, белизна, доброта...» — sifatdan yasalgan otlar!"
+    },
+    {
+      "id": 52,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Кому принадлежит определение риторики как «Искусство убеждать принадлежит…»?",
+      "question": "Какому античному мыслителю принадлежит классическое понимание риторики как «искусства убеждать» (трактат «Риторика»)?",
+      "options": {
+        "A": "Аристотелю",
+        "B": "Платону",
+        "C": "Сократу",
+        "D": "Демосфену"
+      },
+      "correct_answer": "A",
+      "translation_uz": "Ritorikani «ishontirish san’ati» sifatida ta’riflash («Ritorika» traktati) qaysi antik mutafakkirga tegishli?",
+      "explanation_uz": "Ritorikaning «ishontirish san’ati» sifatidagi klassik ta’rifi Aristotelga tegishli. U o‘zining «Ritorika» asarida notiqlikni har bir aniq mavzu bo‘yicha ishontirishning mavjud usullarini topish mahorati deb izohlagan."
+    },
+    {
+      "id": 53,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Чему учит риторика?",
+      "question": "Чему прежде всего учит риторика как учебная и практическая дисциплина?",
+      "options": {
+        "A": "Грамотно, логично, выразительно и убедительно говорить, подбирать аргументы, строить речь с учётом аудитории и выступать публично.",
+        "B": "Лишь дословному письменному переводу деловых контрактов с иностранных языков.",
+        "C": "Только фонетической транскрипции и истории происхождения древних алфавитов.",
+        "D": "Исключительно правилам орфографии, пунктуации и морфологического разбора слов."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Ritorika fani birinchi navbatda nimani o‘rgatadi?",
+      "explanation_uz": "Ritorika — samarali va maqsadli nutqiy muloqot san’ati. U savodli, mantiqiy, ifodali va ishontirarli gapirishni, dalillar (argumentlar) tanlashni, auditoriyani inobatga olib nutq tuzishni va omma oldida chiqish qilishni o‘rgatadi."
+    },
+    {
+      "id": 54,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Из чего состоит речь?",
+      "question": "Из каких трёх обязательных композиционных частей состоит публичная речь?",
+      "options": {
+        "A": "Тезис, эпиграф, постскриптум.",
+        "B": "Заголовок, аннотация, список литературы.",
+        "C": "Диалог, монолог, полилог.",
+        "D": "Вступление, основная часть, заключение."
+      },
+      "correct_answer": "D",
+      "translation_uz": "Omma oldidagi nutq (публичная речь) qaysi uchta asosiy kompozitsion qismdan iborat?",
+      "explanation_uz": "Nutq kompozitsiyasi 3 qismdan tashkil topadi: 1) Вступление (kirish — diqqatni tortish va mavzuni tanishtirish), 2) Основная часть (asosiy qism — mavzuni ochib berish va dalillar keltirish), 3) Заключение (xulosa — yakun yasash). Lingvistik nuqtayi nazardan bog‘langan nutq gaplar va fikrlardan (высказывания и предложения) tuziladi."
+    },
+    {
+      "id": 55,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Родиной риторикой считается …?",
+      "question": "Какая страна и эпоха считаются родиной риторики как систематического искусства публичного убеждения?",
+      "options": {
+        "A": "Древняя Греция (V век до н. э.)",
+        "B": "Древний Египет (X век до н. э.)",
+        "C": "Византия (V век н. э.)",
+        "D": "Древний Рим (I век н. э.)"
+      },
+      "correct_answer": "A",
+      "translation_uz": "Ritorikaning (tizimli notiqlik san’ati sifatida) vatani qaysi mamlakat va davr hisoblanadi?",
+      "explanation_uz": "Ritorikaning vatani — Qadimgi Yunoniston (Древняя Греция). Tizimli notiqlik san’ati miloddan avvalgi V asrda yunon dunyosida, xususan Sitsiliyadagi yunon shaharlarida shakllangan. Qadimgi Rimda (Sitseron, Kvintilian) u keyinchalik rivojlantirilgan."
+    },
+    {
+      "id": 56,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Укажите главные члены предложения (в предложении)",
+      "question": "Укажите грамматическую основу (главные члены) предложения: «Студенты первого курса активно изучают русский язык».",
+      "options": {
+        "A": "студенты курса (подлежащее) — изучают язык (сказуемое)",
+        "B": "студенты (подлежащее) — изучают (сказуемое)",
+        "C": "русский язык (подлежащее) — изучают (сказуемое)",
+        "D": "студенты первого курса (подлежащее) — активно изучают (сказуемое)"
+      },
+      "correct_answer": "B",
+      "translation_uz": "«Студенты первого курса активно изучают русский язык» («Birinchi kurs talabalari rus tilini faol o‘rganishmoqda») gapining bosh bo‘laklarini (ega va kesimni) ko‘rsating.",
+      "explanation_uz": "Gapning grammatik asosini faqat ega va kesim tashkil etadi: kim? — «студенты» (подлежащее), nima qilyaptilar? — «изучают» (сказуемое). «Первого курса» (aniqlovchi), «активно» (hol), «русский язык» (to‘ldiruvchi + aniqlovchi) — bular ikkinchi darajali bo‘laklar, ular bosh bo‘lakka kirmaydi."
+    },
+    {
+      "id": 57,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Подлежащее - это …",
+      "question": "Выберите грамматически точное определение подлежащего:",
+      "options": {
+        "A": "Главный член предложения, который сообщает о действии, состоянии или признаке предмета речи.",
+        "B": "Главный член двусоставного предложения, называющий предмет речи, о котором сообщается в сказуемом (обычно отвечает на вопросы «кто?», «что?»).",
+        "C": "Любое существительное в начале предложения независимо от его падежа.",
+        "D": "Второстепенный член предложения, отвечающий на вопросы косвенных падежей («кого?», «чего?», «кому?»)."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Ega (подлежащее)ning grammatik jihatdan aniq ta’rifini tanlang.",
+      "explanation_uz": "Ega — ikki tarkibli gapning bosh bo‘lagi bo‘lib, kesimda u haqida xabar berilayotgan nutq predmetini bildiradi va odatda Imenitelniy padejdagi «кто?» / «что?» so‘roqlariga javob beradi. Masalan: «Студент читает» («Студент» — ega). Gap boshida turgan har qanday ot ega bo‘lavermaydi (masalan, «Мне холодно» gapida ega yo‘q)."
+    },
+    {
+      "id": 58,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Выберите правильный вариант слова в предложении (падежная форма слова)",
+      "question": "Выберите правильную падежную форму слова в предложении: «Я давно интересуюсь мировой ...»",
+      "options": {
+        "A": "экономике (Дательный падеж)",
+        "B": "экономики (Родительный падеж)",
+        "C": "экономику (Винительный падеж)",
+        "D": "экономикой (Творительный падеж)"
+      },
+      "correct_answer": "D",
+      "translation_uz": "«Я давно интересуюсь мировой ...» («Men ancha vaqtdan beri jahon iqtisodiyoti bilan qiziqaman») gapida so‘zning to‘g‘ri kelishik shaklini tanlang.",
+      "explanation_uz": "«Интересоваться» (qiziqmoq) fe’li rus tilida har doim Tvoritelniy padejni (кем? чем? — kim/nima bilan?) talab qiladi: «интересуюсь (чем?) мировой экономикой». Shuning uchun «экономику», «экономики», «экономике» shakllari noto‘g‘ri."
+    },
+    {
+      "id": 59,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Сказуемое – это …",
+      "question": "Какое определение сказуемого и распределение его видов являются ВЕРНЫМИ?",
+      "options": {
+        "A": "Главный член предложения, сообщающий о действии, состоянии или признаке подлежащего: «работает» (простое глагольное), «начал работать» (составное глагольное), «стал врачом» (составное именное).",
+        "B": "Главный член предложения, сообщающий о действии: «начал работать» (простое глагольное), «работает» (составное глагольное), «стал врачом» (дополнение).",
+        "C": "Главный член предложения, отвечающий только на вопрос «кто? что?»: «стал врачом» (простое глагольное), «работает» (составное именное).",
+        "D": "Второстепенный член предложения, поясняющий подлежащее: «работает» (простое), «стал врачом» (составное глагольное)."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Kesim (сказуемое)ning ta’rifi va uning turlariga berilgan misollar TO‘G‘RI ko‘rsatilgan variantni tanlang.",
+      "explanation_uz": "Kesim — eganing harakati, holati yoki belgisini bildiruvchi bosh bo‘lak. Uning 3 turi bor: 1) sodda fe’l kesim («работает»), 2) qo‘shma fe’l kesim («начал работать» — yordamchi fe’l + infinitiv), 3) qo‘shma ot kesim («стал врачом» — bog‘lama fe’l + ot/sifat)."
+    },
+    {
+      "id": 60,
+      "section_id": 6,
+      "section_name": "Риторика и члены предложения",
+      "original_topic": "Вместо точек поставьте соответствующее местоимение в нужной форме. Мои года – … богатство.",
+      "question": "Вместо точек поставьте соответствующее местоимение в нужной форме: «Мои года — ... богатство».",
+      "options": {
+        "A": "моё",
+        "B": "мой",
+        "C": "моя",
+        "D": "мои"
+      },
+      "correct_answer": "A",
+      "translation_uz": "Nuqtalar o‘rniga kerakli shakldagi olmoshni qo‘ying: «Мои года — ... богатство» («Mening yillarim — mening boyligim»).",
+      "explanation_uz": "Klassik tuzoq! Gap boshida «мои года» ko‘plikda bo‘lgani uchun ko‘pchilik avtomatik «мои» deb yuboradi. Aslida esa olmosh o‘zidan keyingi «богатство» (boylik) so‘zi bilan moslashadi: «богатство» — sredniy rod, birlik, shuning uchun to‘g‘ri javob — «моё богатство»."
+    },
+    {
+      "id": 61,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Конструкции целевых отношений в сложном предложении (союзы).",
+      "question": "Укажите ряд, в котором ВСЕ союзы используются для выражения ЦЕЛЕВЫХ отношений в сложноподчинённом предложении:",
+      "options": {
+        "A": "если, если бы, при условии что, раз",
+        "B": "хотя, несмотря на то что, пускай, даром что",
+        "C": "чтобы, для того чтобы, с тем чтобы, затем чтобы",
+        "D": "потому что, так как, поскольку, ибо"
+      },
+      "correct_answer": "C",
+      "translation_uz": "Ergash gapli qo‘shma gapda BARCHA bog‘lovchilar MAQSAD (целевые) munosabatlarini bildiradigan qatorni ko‘rsating.",
+      "explanation_uz": "Maqsad ergash gaplari («зачем? с какой целью?») «чтобы, для того чтобы, с тем чтобы, затем чтобы» (shuningdek kitobiy «дабы») bog‘lovchilari bilan bog‘lanadi va vergul bilan ajratiladi. Qolgan qatorlar: 1) sabab, 2) to‘siqsizlik (уступка), 3) shart bog‘lovchilari."
+    },
+    {
+      "id": 62,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Правильно поставьте окончание в словосочетании (единственное или множественное число).",
+      "question": "В каком ряду ВСЕ словосочетания правильно поставлены в Именительный падеж множественного числа?",
+      "options": {
+        "A": "интересние книги, новые учебники, большие окны, тёплые моря",
+        "B": "интересная книги, новые учебника, большие окна, тёплые моря",
+        "C": "интересные книги, новые учебники, большие окна, тёплые моря",
+        "D": "интересные книги, новой учебники, большой окна, тёплые мори"
+      },
+      "correct_answer": "C",
+      "translation_uz": "BARCHA so‘z birikmalari Imenitelniy padej ko‘plik (множественное число) shaklida TO‘G‘RI yozilgan qatorni ko‘rsating.",
+      "explanation_uz": "Ko‘plikda sifatlar rodga ajralmaydi va -ые / -ие qo‘shimchasini oladi («интересные, новые, большие, тёплые»). Sredniy rod otlari ko‘plikda -а / -я ga tugaydi: окно -> окна («окны» xato!), море -> моря («мори» xato!)."
+    },
+    {
+      "id": 63,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Поставьте правильный вариант сравнительного прилагательного. (окончания сравнительных прилагательных).",
+      "question": "В каком предложении сравнительная степень прилагательного образована БЕЗ грамматических ошибок?",
+      "options": {
+        "A": "Этот вариант решения оказался более лучше и проще прежнего.",
+        "B": "Этот вариант решения оказался более удачным и заметно проще прежнего.",
+        "C": "Новая улица в центре города стала более красивее старой.",
+        "D": "Вторая задача на экзамене была самой сложнее первой."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Qaysi gapda sifatning qiyosiy darajasi (сравнительная степень) grammatik XATOSIZ yasalgan?",
+      "explanation_uz": "Rus tilida qiyosiy daraja ikki xil yasaladi: sodda (красивее, проще, лучше — o‘zgarmaydi) yoki qo‘shma («более / менее» + oddiy sifat: более удачный, более красивый). Ikkalasini aralashtirib qo‘yish — qo‘pol xato! Shuning uchun «более лучше», «более красивее», «самой сложнее» deyish mutlaqo mumkin emas."
+    },
+    {
+      "id": 64,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Союзы сравнения и сопоставления в сложных предложениях.",
+      "question": "В каком предложении использован именно союз СРАВНЕНИЯ (а не сопоставления, следствия или цели)?",
+      "options": {
+        "A": "Он предпочитает учиться утром, а я занимаюсь вечером.",
+        "B": "На улице похолодало, так что мы надели тёплые куртки.",
+        "C": "Снег блестел под луной, словно его посыпали серебром.",
+        "D": "Чем больше ты читаешь, тем богаче становится твой словарный запас."
+      },
+      "correct_answer": "C",
+      "translation_uz": "Qaysi gapda chog‘ishtirish, oqibat yoki maqsad emas, aynan O‘XSHATISH / QIYOSLASH bog‘lovchisi (союз сравнения) ishlatilgan?",
+      "explanation_uz": "O‘xshatish (сравнение) bog‘lovchilari: «как, словно, будто, точно, как будто, чем, нежели» («Qor go‘yo kumush sepilgandek yaltirardi»). «А» va «чем... тем» — chog‘ishtirish (сопоставление), «так что» esa — oqibat (следствие)."
+    },
+    {
+      "id": 65,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Какие качества характеризуют стиль написания аннотации к научной статье?",
+      "question": "Какие стилевые качества являются обязательными для аннотации к научной статье?",
+      "options": {
+        "A": "Художественная выразительность, риторические восклицания и полемический тон.",
+        "B": "Краткость, ясность, точность, логичность, информативность, объективность и стилистическая нейтральность.",
+        "C": "Подробный пересказ всех разделов статьи с включением личных примеров и разговорных оборотов.",
+        "D": "Эмоциональность, образность, использование метафор и высокая субъективная оценка автора."
+      },
+      "correct_answer": "B",
+      "translation_uz": "Ilmiy maqola annotatsiyasining yozilish uslubiga qaysi sifatlar xos?",
+      "explanation_uz": "Ilmiy maqola annotatsiyasi qisqa, tushunarli, aniq, mantiqiy, axborotga boy, xolis (obyektiv) va neytral uslubda bo‘lishi shart. Unda ortiqcha tafsilotlar, hissiyotlar, badiiy obrazlar yoki asossiz maqtovlar bo‘lmasligi kerak."
+    },
+    {
+      "id": 66,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Условно-уступительные отношения в сложном предложении. (союзы)",
+      "question": "Какой союз выражает именно УСЛОВНО-УСТУПИТЕЛЬНЫЕ отношения в предложении: «... завтра пойдёт дождь, мы всё равно поедем за город»?",
+      "options": {
+        "A": "При условии что",
+        "B": "Тогда как",
+        "C": "Даже если",
+        "D": "Потому что"
+      },
+      "correct_answer": "C",
+      "translation_uz": "«... завтра пойдёт дождь, мы всё равно поедем за город» («Hatto ertaga yomg‘ir yog‘sa ham, biz baribir shahar tashqarisiga chiqamiz») gapida aynan SHART-TO‘SIQSIZLIK (условно-уступительные) munosabatini qaysi bog‘lovchi ifodalaydi?",
+      "explanation_uz": "«Даже если» (hatto ... bo‘lsa ham) — ham shart, ham to‘siqsizlik ma’nosini birlashtiruvchi maxsus konstruksiya. «При условии что» — faqat sof shart («yomg‘ir yog‘sa boramiz» degan teskari ma’no chiqib qoladi), «потому что» — sabab, «тогда как» — qiyoslash."
+    },
+    {
+      "id": 67,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Составьте предложение из слов.",
+      "question": "Выберите грамматически и стилистически наиболее правильное предложение, составленное из слов: «студенты, язык, изучают, русский, нашего, факультета, с интересом».",
+      "options": {
+        "A": "Студенты нашего факультета с интересом изучают русский язык.",
+        "B": "Нашего студенты факультета изучают язык русский с интересом.",
+        "C": "С интересом нашего факультета изучают студенты русский язык.",
+        "D": "Русский язык нашего факультета с интересом изучают студенты."
+      },
+      "correct_answer": "A",
+      "translation_uz": "Berilgan so‘zlardan grammatik va uslubiy jihatdan eng to‘g‘ri tuzilgan gapni tanlang.",
+      "explanation_uz": "Gap tuzishda avval grammatik asosni topamiz: «Студенты (кто?) изучают (что делают?)». Keyin bog‘langan so‘zlarni o‘z egasi yoniga qo‘yamiz: «студенты (какие/чего?) нашего факультета», «изучают (как?) с интересом», «изучают (что?) русский язык». Boshqa variantlarda «нашего факультета» xato so‘zga bog‘lanib qolgan."
+    },
+    {
+      "id": 68,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Согласование числительного с существительным в предложении.",
+      "question": "В каком ряду ВСЕ сочетания числительных с существительными грамматически ПРАВИЛЬНЫ?",
+      "options": {
+        "A": "21 книга, 22 книг, 25 книги, 14 книги",
+        "B": "21 книга, 22 книги, 25 книг, 14 книг",
+        "C": "21 книга, 22 книги, 25 книг, 14 книги",
+        "D": "21 книг, 22 книги, 25 книг, 114 книги"
+      },
+      "correct_answer": "B",
+      "translation_uz": "Sonlarning otlar bilan moslashuvi BARCHA birikmalarda grammatik jihatdan TO‘G‘RI berilgan qatorni ko‘rsating.",
+      "explanation_uz": "Qoida: 1 (21, 31...) bilan — Im.p. birlik (21 книга); 2–4 (22, 23, 24...) bilan — Rod.p. birlik (22 книги); 5–20 (25, 30...) bilan — Rod.p. ko‘plik (25 книг). ENG KATTA TUZOQ: 11–14 (va 111–114) sonlari oxiri 1–4 ga o‘xshasa ham, har doim Rod.p. ko‘plik talab qiladi: «14 книг», «114 книг» («14 книги» xato!)."
+    },
+    {
+      "id": 69,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Согласование прилагательного с существительным в предложении.",
+      "question": "Выберите правильную форму прилагательных в Творительном падеже: «Мы долго разговаривали с ... студентом и с ... студенткой».",
+      "options": {
+        "A": "хорошим / хорошей",
+        "B": "хорошем / хорошей",
+        "C": "хорошему / хорошей",
+        "D": "хорошим / хорошую"
+      },
+      "correct_answer": "A",
+      "translation_uz": "Tvoritelniy padejda (kim bilan?) sifatlarning to‘g‘ri shaklini tanlang: «Мы долго разговаривали с ... студентом и с ... студенткой».",
+      "explanation_uz": "Tvoritelniy padej («с кем?»)da: mujskoy rod (студент) -> «с хорошим студентом» (-им, «хорошем» esa Predlojniy padejda bo‘ladi — о хорошем студенте!); jenskiy rod (студентка) -> «с хорошей студенткой» (-ей)."
+    },
+    {
+      "id": 70,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Самостоятельные и служебные части речи",
+      "question": "Какая часть речи считается особой и НЕ относится ни к самостоятельным, ни к служебным частям речи?",
+      "options": {
+        "A": "Междометие",
+        "B": "Наречие",
+        "C": "Частица",
+        "D": "Предлог"
+      },
+      "correct_answer": "A",
+      "translation_uz": "Qaysi so‘z turkumi alohida hisoblanadi va NA mustaqil (самостоятельные), NA yordamchi (служебные) so‘z turkumlariga kirmaydi?",
+      "explanation_uz": "Mustaqil so‘z turkumlari: ot, sifat, son, olmosh, fe’l, ravish (maktab tasnifida sifatdosh va ravishdosh — fe’l shakllari). Yordamchi so‘z turkumlari: predlog, soyuz, chastitsa (частица). Undov so‘z — «междометие» (ах!, ой!, ура!) esa alohida turkum bo‘lib, ikkalasiga ham kirmaydi."
+    },
+    {
+      "id": 71,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Что такое деепричастие?",
+      "question": "В предложении «Улыбаясь, он вошёл в комнату» слово «улыбаясь» является:",
+      "options": {
+        "A": "главным сказуемым, так как называет основное действие в предложении.",
+        "B": "деепричастием, так как обозначает добавочное действие («что делая?») и не изменяется.",
+        "C": "причастием, так как обозначает признак предмета по действию («какой?»).",
+        "D": "наречием, так как образовано от качественного прилагательного."
+      },
+      "correct_answer": "B",
+      "translation_uz": "«Улыбаясь, он вошёл в комнату» («Jilmayib, u xonaga kirdi») gapidagi «улыбаясь» so‘zi nima hisoblanadi?",
+      "explanation_uz": "«Улыбаясь» — ravishdosh (деепричастие): asosiy harakat («вошёл» — kirdi) bilan birga bajarilayotgan qo‘shimcha harakatni bildiradi, «что делая?» (nima qilib?) so‘rog‘iga javob beradi va o‘zgarmaydi."
+    },
+    {
+      "id": 72,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Простое и сложное предложение.",
+      "question": "Какое из приведённых предложений является ПРОСТЫМ (имеет только одну грамматическую основу)?",
+      "options": {
+        "A": "Студент читает учебник, а преподаватель объясняет новую тему.",
+        "B": "Когда студент прочитал главу, он закрыл учебник.",
+        "C": "За окном пошёл дождь, и в аудитории стало прохладно.",
+        "D": "Студент внимательно читает учебник и записывает важные термины."
+      },
+      "correct_answer": "D",
+      "translation_uz": "Keltirilgan gaplardan qaysi biri SODDA gap (простое предложение — faqat bitta grammatik asosga ega)?",
+      "explanation_uz": "Juda muhim tuzoq! «Студент читает и записывает» gapida ikkita kesim bor, lekin ikkalasi ham bitta egaga («студент») tegishli — bular uyushiq kesimlar (однородные сказуемые), shuning uchun gap SODDA hisoblanadi. Qolgan uchala gapda esa ikkitadan mustaqil grammatik asos mavjud, ular — qo‘shma gaplar."
+    },
+    {
+      "id": 73,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Из предложенных вариантов слов найти прилагательное.",
+      "question": "Укажите слово, которое является именно ИМЕНЕМ ПРИЛАГАТЕЛЬНЫМ:",
+      "options": {
+        "A": "украшенный",
+        "B": "красиво",
+        "C": "красивый",
+        "D": "красота"
+      },
+      "correct_answer": "C",
+      "translation_uz": "Aynan SIFAT (имя прилагательное) bo‘lgan so‘zni toping.",
+      "explanation_uz": "Barcha so‘zlar bir o‘zakli bo‘lgani uchun diqqat talab qiladi: «красивый» (chiroyli — какой?) — sifat; «красиво» (chiroyli tarzda — как?) — ravish (наречие); «красота» (chiroy — что?) — ot (существительное); «украшенный» (bezatilgan — fe’ldan yasalgan) — sifatdosh (причастие)."
+    },
+    {
+      "id": 74,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Определить к какой части речи относится слово? (например: пятнадцатый- это …)",
+      "question": "К какой части речи и разряду относится слово «пятнадцатый»?",
+      "options": {
+        "A": "Качественное прилагательное",
+        "B": "Количественное числительное",
+        "C": "Порядковое числительное",
+        "D": "Собирательное числительное"
+      },
+      "correct_answer": "C",
+      "translation_uz": "«Пятнадцатый» («o‘n beshinchi») so‘zi qaysi so‘z turkumi va ma’no turiga kiradi?",
+      "explanation_uz": "«Пятнадцатый» — tartib son (порядковое числительное), «который по счёту?» (nechanchi?) so‘rog‘iga javob beradi va rod, son, kelishikda sifat kabi turlanadi (пятнадцатый студент, пятнадцатая страница). Sanoq son — «пятнадцать», jamlovchi son esa — «пятеро»."
+    },
+    {
+      "id": 75,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Простое и сложное предложение. (состав)",
+      "question": "Какое предложение является простым ОДНОСОСТАВНЫМ (содержит только один главный член)?",
+      "options": {
+        "A": "Над городом ярко светит весеннее солнце.",
+        "B": "Прозвенел звонок, и лекция началась.",
+        "C": "Студент читает статью, а одногруппник делает конспект.",
+        "D": "Зимой на улице рано темнеет."
+      },
+      "correct_answer": "D",
+      "translation_uz": "Qaysi gap bir tarkibli sodda gap (простое односоставное предложение — faqat bitta bosh bo‘lakka ega) hisoblanadi?",
+      "explanation_uz": "«Зимой на улице рано темнеет» («Qishda ko‘chada erta qorong‘i tushadi») gapida faqat kesim («темнеет») bor, ega yo‘q va qo‘yib ham bo‘lmaydi — bu bir tarkibli (односоставное) sodda gap. «Светит солнце» — ikki tarkibli sodda gap (ega + kesim); qolgan ikkitasi esa qo‘shma gaplardir."
+    },
+    {
+      "id": 76,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Сложноподчинённое предложение: ….",
+      "question": "Укажите именно СЛОЖНОПОДЧИНЁННОЕ предложение (СПП), состоящее из главной и зависимой придаточной части:",
+      "options": {
+        "A": "Ты готовишься к сессии, а я проверяю конспекты по истории.",
+        "B": "Наступил вечер, на улицах зажглись яркие фонари.",
+        "C": "Я знаю, что ты серьёзно готовишься к зимней сессии.",
+        "D": "Студент выучил все правила и уверенно сдал зачёт."
+      },
+      "correct_answer": "C",
+      "translation_uz": "Bosh va ergash qismdan iborat bo‘lgan ergash gapli qo‘shma gapni (СПП — сложноподчинённое предложение) ko‘rsating.",
+      "explanation_uz": "«Я знаю (главная часть), что ты серьёзно готовишься... (придаточная часть)» — tobe bog‘lovchi «что» bilan bog‘langan ergash gapli qo‘shma gap (СПП). Boshqa variantlar: 1) «а» bilan bog‘langan teng bog‘langan qo‘shma gap (ССП); 2) bog‘lovchisiz qo‘shma gap (БСП); 3) uyushiq kesimli sodda gap."
+    },
+    {
+      "id": 77,
+      "section_id": 7,
+      "section_name": "Грамматика и конструкции",
+      "original_topic": "Что выражают союзы «потому что», «если», «когда», «который», «чтобы».",
+      "question": "В каком варианте ВЕРНО указаны основные значения слов «потому что», «если», «когда», «чтобы» и грамматический статус слова «который»?",
+      "options": {
+        "A": "«потому что» — следствие, «если» — уступка, «когда» — причина, «чтобы» — условие; «который» — подчинительный союз.",
+        "B": "«потому что» — причина, «если» — цель, «когда» — время, «чтобы» — условие; «который» — сочинительный союз.",
+        "C": "«потому что» — причина, «если» — условие, «когда» — цель, «чтобы» — время; «который» — предлог.",
+        "D": "«потому что» — причина, «если» — условие, «когда» — время, «чтобы» — цель; «который» — союзное слово (определительные отношения)."
+      },
+      "correct_answer": "D",
+      "translation_uz": "«Потому что», «если», «когда», «чтобы» bog‘lovchilarining asosiy ma’nolari va «который» so‘zining grammatik maqomi TO‘G‘RI ko‘rsatilgan variantni tanlang.",
+      "explanation_uz": "Asosiy ma’nolar: «потому что» — sabab (причина), «если» — shart (условие), «когда» — payt (время), «чтобы» — maqsad (цель). Muhim nozik jihat: «который» oddiy bog‘lovchi emas, balki bog‘lovchi so‘z (союзное слово — gap bo‘lagi ham bo‘ladi) va aniqlovchi munosabatlarini bildiradi."
+    },
+    {
+      "id": 78,
+      "section_id": 8,
+      "section_name": "Перевод и итоговые упражнения",
+      "original_topic": "Переведите на русский язык: Kechirasiz, sana noto‘g‘ri ko‘rsatilgan, uni tuzatish kerak.",
+      "question": "Выберите грамматически правильный перевод: «Kechirasiz, sana noto‘g‘ri ko‘rsatilgan, uni tuzatish kerak».",
+      "options": {
+        "A": "Извините, дата указан неправильно, его необходимо исправить.",
+        "B": "Извините, дата указана неправильно, её необходимо исправить.",
+        "C": "Извините, дата указано неправильно, её нужно исправлять.",
+        "D": "Извините, число указана неверно, их надо исправить."
+      },
+      "correct_answer": "B",
+      "translation_uz": "«Kechirasiz, sana noto‘g‘ri ko‘rsatilgan, uni tuzatish kerak» gapining to‘g‘ri ruscha tarjimasini tanlang.",
+      "explanation_uz": "«Дата» (sana) — jenskiy rod! Shuning uchun qisqa sifatdosh ham jenskiy rodda «указана» («указан», «указано» xato!), olmosh esa «её» («его» emas!) bo‘lishi kerak. Bir martalik aniq tuzatish harakati uchun tugallangan tus «исправить» («исправлять» emas) ishlatiladi."
+    },
+    {
+      "id": 79,
+      "section_id": 8,
+      "section_name": "Перевод и итоговые упражнения",
+      "original_topic": "Переведите на русский язык: Men sizning mehmonxonangizdan ikki kishilik xonani oldidan band qilmoqchiman.",
+      "question": "Выберите точный и грамматически правильный перевод: «Men sizning mehmonxonangizdan ikki kishilik xonani oldidan band qilmoqchiman».",
+      "options": {
+        "A": "Я хотел бы заранее забронировать двухместный номер в вашей гостинице.",
+        "B": "Я хотел бы заранее забронировать двухместную комнату из вашей гостиницы.",
+        "C": "Я хочу заранее бронировать номер на двое человек в вашем гостинице.",
+        "D": "Я хотел бы раньше забронировать двухместный номер на вашей гостинице."
+      },
+      "correct_answer": "A",
+      "translation_uz": "«Men sizning mehmonxonangizdan ikki kishilik xonani oldidan band qilmoqchiman» gapining aniq va xatosiz ruscha tarjimasini tanlang.",
+      "explanation_uz": "Mehmonxona xonasi rus tilida «номер» deyiladi («комната» emas), ikki kishilik — «двухместный номер» (yoki «номер на двоих»). «Mehmonxonangizdan» ma’nosi rus tilida «в вашей гостинице» (jenskiy rod! «из вашей», «в вашем», «на вашей» xato!) shaklida beriladi. «Oldindan» — «заранее»."
+    },
+    {
+      "id": 80,
+      "section_id": 8,
+      "section_name": "Перевод и итоговые упражнения",
+      "original_topic": "Переведите на русский язык: Kompaniya ishlab chiqarish hajmini oshirdi.",
+      "question": "Выберите точный и грамматически правильный перевод: «Kompaniya ishlab chiqarish hajmini oshirdi».",
+      "options": {
+        "A": "Компания увеличил объём производства.",
+        "B": "Компания увеличила объём производству.",
+        "C": "Компания увеличила объём производства.",
+        "D": "Компания увеличила объёма производства."
+      },
+      "correct_answer": "C",
+      "translation_uz": "«Kompaniya ishlab chiqarish hajmini oshirdi» gapining to‘g‘ri ruscha tarjimasini tanlang.",
+      "explanation_uz": "«Компания» — jenskiy rod, shuning uchun o‘tgan zamon fe’li «увеличила» («увеличил» xato!). «Увеличила (что?) объём» — Vinitelniy padej («объёма» xato!), «объём (чего?) производства» — Roditelniy padej («производству» xato!)."
+    },
+    {
+      "id": 81,
+      "section_id": 8,
+      "section_name": "Перевод и итоговые упражнения",
+      "original_topic": "Числительное как часть речи. (категории, правописание Ь знака, употребление с существительным два, пятеро)",
+      "question": "В каком ряду допущена ОШИБКА в правописании мягкого знака (ь) в числительных или в употреблении собирательного числительного «пятеро»?",
+      "options": {
+        "A": "пятьдесят, семнадцать, пятеро друзей",
+        "B": "пятьдесят, восемнадцать, пятеро студенток",
+        "C": "восемьдесят, пятнадцать, пятеро детей",
+        "D": "семьсот, тридцать, пятеро суток"
+      },
+      "correct_answer": "B",
+      "translation_uz": "Qaysi qatorda sonlarda yumshatish belgisi (ь) imlosida yoki «пятеро» jamlovchi sonini ishlatishda XATO bor?",
+      "explanation_uz": "Qoidalar: 1) «ь» belgisi 5–20 va 30 sonlarining oxirida (пятнадцать, тридцать), 50–80 va 500–900 sonlarining o‘rtasida yoziladi (пятьдесят, семьсот). 2) «Пятеро» jamlovchi soni erkak shaxslar (пятеро друзей), bolalar (пятеро детей) va faqat ko‘plikda keladigan otlar (пятеро суток) bilan ishlatiladi, lekin katta yoshli AYOLLAR bilan ISHLATILMAYDI! To‘g‘risi: «пять студенток» («пятеро студенток» — xato!)."
+    },
+    {
+      "id": 82,
+      "section_id": 8,
+      "section_name": "Перевод и итоговые упражнения",
+      "original_topic": "Определение количественного и порядкового числительного.",
+      "question": "В каком варианте приведена правильная пара: сначала КОЛИЧЕСТВЕННОЕ числительное с существительным, а затем ПОРЯДКОВОЕ?",
+      "options": {
+        "A": "пять студентов — пятый студент",
+        "B": "второй урок — сотый участник",
+        "C": "пятый студент — пять студентов",
+        "D": "пятеро друзей — сто студентов"
+      },
+      "correct_answer": "A",
+      "translation_uz": "Qaysi variantda avval SANOQ son (количественное), keyin esa TARTIB son (порядковое) juftligi to‘g‘ri berilgan?",
+      "explanation_uz": "Sanoq son miqdorni bildiradi va «сколько?» so‘rog‘iga javob beradi («пять студентов» — nechta talaba?). Tartib son sanoq tartibini bildiradi va «который?» so‘rog‘iga javob beradi («пятый студент» — nechanchi talaba?). Birinchi noto‘g‘ri variantda tartib teskari berilgan; qolganlarida ikkalasi bir turdagi sonlar."
+    },
+    {
+      "id": 83,
+      "section_id": 8,
+      "section_name": "Перевод и итоговые упражнения",
+      "original_topic": "Составьте предложение из данных слов: компании, убедить, партнёров, руководитель, нашей, сумел",
+      "question": "Выберите грамматически и стилистически правильное предложение из набора слов: «компании, убедить, партнёров, руководитель, нашей, сумел».",
+      "options": {
+        "A": "Компании руководитель нашей убедить сумел партнёров.",
+        "B": "Нашей руководитель компании сумел партнёров убедить.",
+        "C": "Руководитель нашей компании сумел убедить партнёров.",
+        "D": "Руководитель партнёров сумел убедить нашей компании."
+      },
+      "correct_answer": "C",
+      "translation_uz": "«Компании, убедить, партнёров, руководитель, нашей, сумел» so‘zlaridan to‘g‘ri tuzilgan gapni tanlang.",
+      "explanation_uz": "To‘g‘ri ma’no va sintaksis: «Руководитель нашей компании (bizning kompaniyamiz rahbari — ega + aniqlovchilar) сумел убедить (ishontira oldi — qo‘shma fe’l kesim) партнёров (hamkorlarni — to‘ldiruvchi)». «Руководитель партнёров» degan variantda gapning ma’nosi butunlay buzilgan."
+    },
+    {
+      "id": 84,
+      "section_id": 8,
+      "section_name": "Перевод и итоговые упражнения",
+      "original_topic": "Определение существительных по падежам: Определите падеж существительного: Нет света.",
+      "question": "Определите падеж и число существительного в выражении: «Нет света».",
+      "options": {
+        "A": "Именительный падеж, множественное число",
+        "B": "Родительный падеж, единственное число",
+        "C": "Винительный падеж, единственное число",
+        "D": "Дательный падеж, единственное число"
+      },
+      "correct_answer": "B",
+      "translation_uz": "«Нет света» («Chiroq / yorug‘lik yo‘q») birikmasidagi «света» otining kelishigi va sonini aniqlang.",
+      "explanation_uz": "Rus tilida inkor ma’nosidagi «нет» (yo‘q) so‘zidan keyin ot har doim Roditelniy padejda keladi: нет (чего?) — света. Boshlang‘ich shakli — «свет» (birlik, mujskoy rod). Oxiri -а bilan tugagani uchun uni jenskiy rod yoki ko‘plik Imenitelniy padej bilan adashtirmang!"
+    },
+    {
+      "id": 85,
+      "section_id": 8,
+      "section_name": "Перевод и итоговые упражнения",
+      "original_topic": "Укажите форму множественного числа слова «дом, город, доктор, глаз»",
+      "question": "Укажите правильные формы Именительного падежа множественного числа для слов «дом, город, доктор, глаз»:",
+      "options": {
+        "A": "домы, городы, докторы, глазы",
+        "B": "дома, городы, доктора, глазы",
+        "C": "домы, города, докторы, глаза",
+        "D": "дома, города, доктора, глаза"
+      },
+      "correct_answer": "D",
+      "translation_uz": "«Дом, город, доктор, глаз» so‘zlarining Imenitelniy padej ko‘plik (множественное число) shakllari TO‘G‘RI berilgan variantni ko‘rsating.",
+      "explanation_uz": "Bu to‘rtta mujskoy rod oti ko‘plikda oddiy -ы/-и emas, balki urg‘uli -а qo‘shimchasini oladigan istisno/maxsus so‘zlar guruhiga kiradi: дом -> дома, город -> города, доктор -> доктора, глаз -> глаза. «Домы, городы, докторы, глазы» shakllari adabiy tilda noto‘g‘ri!"
+    }
+  ]
+}
