@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rus tili yakuniy imtihoni uchun 85 ta qiyin test savollari, o‘zbekcha tarjima va batafsil grammatik tushuntirishlar bilan interaktiv o‘quv ilovasi.">
+  <title>Rus tili — 85 ta Imtihon Testi</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233B5BDB'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='28' fill='%23ffffff'%3ERU%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rus_tili_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <button type="button" id="brandBtn" class="brand" aria-label="Bosh sahifaga qaytish">
+        <span class="brand-badge" aria-hidden="true">RU</span>
+        <span class="brand-text">
+          <span class="brand-title">Rus tili • 85 Test</span>
+          <span class="brand-sub">Yakuniy imtihon treneri</span>
+        </span>
+      </button>
+
+      <div class="topbar-actions">
+        <button type="button" id="homeNavBtn" class="btn btn-ghost btn-sm hidden" aria-label="Bosh sahifa">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"></path>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Bosh sahifa</span>
+        </button>
+
+        <button type="button" id="themeToggleBtn" class="icon-btn" aria-label="Tungi yoki kunduzgi rejimni almashtirish" title="Tungi / Kunduzgi rejim">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- Loading View -->
+    <section id="loadingView" class="container state-view" aria-live="polite">
+      <div class="state-card">
+        <div class="spinner" aria-hidden="true"></div>
+        <h2 class="state-title">Savollar yuklanmoqda...</h2>
+        <p class="state-desc"><code>rus_tili_85_test_qiyin.json</code> faylidan ma’lumotlar olinmoqda.</p>
+      </div>
+    </section>
+
+    <!-- Error View -->
+    <section id="errorView" class="container state-view hidden" aria-live="assertive">
+      <div class="state-card error-card">
+        <div class="error-icon" aria-hidden="true">!</div>
+        <h2 class="state-title">Test faylini yuklab bo‘lmadi</h2>
+        <p id="errorMessage" class="state-desc">
+          Brauzer lokal faylni (<code>file://</code>) to‘g‘ridan-to‘g‘ri yuklashni cheklagan bo‘lishi mumkin. Ilovani lokal server, GitHub Pages yoki Netlify orqali oching — yoki quyidan JSON faylni tanlang.
+        </p>
+        <div class="state-actions">
+          <button type="button" id="retryFetchBtn" class="btn btn-primary">Qayta urinish</button>
+          <label class="btn btn-secondary file-picker-btn">
+            <span>JSON faylni tanlash</span>
+            <input type="file" id="manualJsonInput" accept=".json,application/json" hidden>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard View -->
+    <section id="dashboardView" class="container view hidden">
+      <!-- Hero Banner -->
+      <div class="hero-card">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="pill pill-primary">85 ta qiyin test</span>
+            <span class="pill pill-neutral">O‘zbekcha tarjima + izoh</span>
+          </div>
+          <h1 class="hero-title">Rus tili yakuniy imtihoniga mukammal tayyorgarlik</h1>
+          <p id="heroSubtitle" class="hero-subtitle">
+            Savollar rus tilida, javobdan so‘ng esa aniq o‘zbekcha tarjima va grammatik tushuntirish. Variantlar har safar tasodifiy aralashtiriladi.
+          </p>
+        </div>
+
+        <div class="mastery-box">
+          <div class="mastery-head">
+            <span class="mastery-label">Umumiy o‘zlashtirish</span>
+            <span id="masteryFraction" class="mastery-value">0 / 85</span>
+          </div>
+          <div class="progress-track progress-track-lg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overallProgressBarWrap">
+            <div id="overallProgressBar" class="progress-fill" style="width: 0%;"></div>
+          </div>
+          <div class="mastery-foot">
+            <span id="masteryHint" class="mastery-hint">O‘rganishni boshlash uchun rejim tanlang</span>
+            <button type="button" id="resetProgressBtn" class="text-danger-btn hidden">Statistikani tozalash</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Statistics Grid -->
+      <div class="stats-grid" aria-label="Umumiy statistika">
+        <article class="stat-card">
+          <div class="stat-icon stat-icon-blue" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path></svg>
+          </div>
+          <div class="stat-body">
+            <span class="stat-label">Jami savollar</span>
+            <strong id="statTotal" class="stat-number">85</strong>
+          </div>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon stat-icon-indigo" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+          </div>
+          <div class="stat-body">
+            <span class="stat-label">Yechilganlar</span>
+            <strong id="statSolved" class="stat-number">0</strong>
+          </div>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon stat-icon-green" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+          </div>
+          <div class="stat-body">
+            <span class="stat-label">To‘g‘ri javoblar</span>
+            <strong id="statAccuracy" class="stat-number">0%</strong>
+          </div>
+        </article>
+
+        <article class="stat-card">
+          <div class="stat-icon stat-icon-red" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          </div>
+          <div class="stat-body">
+            <span class="stat-label">Xato savollar</span>
+            <strong id="statMistakes" class="stat-number">0</strong>
+          </div>
+        </article>
+      </div>
+
+      <!-- 3 Main Modes Grid -->
+      <div class="modes-grid">
+        <!-- Mode 1: Practice -->
+        <article class="mode-card mode-card-practice">
+          <div class="mode-card-head">
+            <span class="mode-tag mode-tag-blue">O‘rganish</span>
+            <h2 class="mode-title">Mashq rejimi</h2>
+            <p class="mode-desc">
+              Darhol to‘g‘ri/noto‘g‘ri tekshirish, ixtiyoriy «Tarjimani ko‘rish» tugmasi va o‘zbekcha batafsil grammatik izoh bilan o‘rganing.
+            </p>
+          </div>
+
+          <div class="mode-options-row">
+            <label class="toggle-switch">
+              <input type="checkbox" id="shufflePracticeQuestions">
+              <span class="toggle-slider" aria-hidden="true"></span>
+              <span class="toggle-text">Savollar tartibini ham aralashtirish</span>
+            </label>
+          </div>
+
+          <div class="mode-card-foot">
+            <button type="button" id="startAllPracticeBtn" class="btn btn-primary btn-block">
+              <span>Barcha 85 ta savolni boshlash</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Mode 2: Exam -->
+        <article class="mode-card mode-card-exam">
+          <div class="mode-card-head">
+            <span class="mode-tag mode-tag-amber">Sessiya • Taymer</span>
+            <h2 class="mode-title">Imtihon rejimi</h2>
+            <p class="mode-desc">
+              Haqiqiy imtihon muhiti: tasodifiy savollar, vaqt chegarasi, tarjimasiz yechish va yakunda barcha savollarning to‘liq tahlili.
+            </p>
+          </div>
+
+          <div class="exam-config">
+            <span class="config-label">Savollar soni va vaqtni tanlang:</span>
+            <div class="segmented-group" id="examCountGroup" role="radiogroup" aria-label="Imtihon savollari soni">
+              <button type="button" class="seg-btn" data-count="20">20</button>
+              <button type="button" class="seg-btn active" data-count="25">25</button>
+              <button type="button" class="seg-btn" data-count="30">30</button>
+              <button type="button" class="seg-btn" data-count="50">50</button>
+            </div>
+            <p id="examConfigMeta" class="config-meta">25 ta tasodifiy savol • 25 daqiqa taymer</p>
+          </div>
+
+          <div class="mode-card-foot">
+            <button type="button" id="startExamBtn" class="btn btn-amber btn-block">
+              <span>Imtihonni boshlash</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </button>
+          </div>
+        </article>
+
+        <!-- Mode 3: Mistakes -->
+        <article class="mode-card mode-card-mistakes">
+          <div class="mode-card-head">
+            <span class="mode-tag mode-tag-red">Takrorlash</span>
+            <h2 class="mode-title">Xatolar ustida ishlash</h2>
+            <p id="mistakesCardDesc" class="mode-desc">
+              Oldin xato javob berilgan savollarni alohida qayta yeching. To‘g‘ri topilgan savol avtomatik ravishda xatolar ro‘yxatidan chiqariladi.
+            </p>
+          </div>
+
+          <div class="mistakes-status-box" id="mistakesStatusBox">
+            <span class="mistakes-count-pill" id="mistakesCountPill">0 ta xato savol</span>
+            <span class="mistakes-note" id="mistakesNote">Hozircha xato qilingan savollar yo‘q</span>
+          </div>
+
+          <div class="mode-card-foot">
+            <button type="button" id="startMistakesBtn" class="btn btn-danger btn-block" disabled>
+              <span>Xatolarni qayta yechish</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <!-- 8 Sections Picker for Practice Mode -->
+      <section class="sections-block" aria-labelledby="sectionsHeading">
+        <div class="block-header">
+          <div>
+            <h2 id="sectionsHeading" class="block-title">Bo‘limlar bo‘yicha mashq qilish</h2>
+            <p class="block-sub">8 ta mavzuviy bo‘limdan birini tanlab, manzilli tayyorlaning</p>
+          </div>
+          <span class="pill pill-neutral">8 ta bo‘lim</span>
+        </div>
+        <div id="sectionsGrid" class="sections-grid"></div>
+      </section>
+
+      <!-- Recent Exam History (only shown if history exists) -->
+      <section id="historyBlock" class="history-block hidden" aria-labelledby="historyHeading">
+        <div class="block-header">
+          <div>
+            <h2 id="historyHeading" class="block-title">So‘nggi imtihon natijalari</h2>
+            <p class="block-sub">Oxirgi topshirilgan sessiyalar statistikasi</p>
+          </div>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </section>
+
+    <!-- Quiz View (Practice, Exam, Mistakes) -->
+    <section id="quizView" class="container quiz-container hidden">
+      <!-- Quiz Header & Progress -->
+      <div class="quiz-header-card">
+        <div class="quiz-header-top">
+          <div class="quiz-meta-left">
+            <span id="quizModeBadge" class="pill pill-primary">Mashq rejimi</span>
+            <h2 id="quizSessionTitle" class="quiz-session-title">Barcha savollar</h2>
+          </div>
+
+          <div class="quiz-meta-right">
+            <!-- Timer (Exam only) -->
+            <div id="examTimerBadge" class="timer-badge hidden" aria-live="off">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span id="examTimerText">25:00</span>
+            </div>
+
+            <!-- Live Score (Practice/Mistakes) -->
+            <div id="liveScoreWrap" class="live-score">
+              <span class="score-chip score-chip-ok" title="To‘g‘ri javoblar">
+                <span aria-hidden="true">✓</span> <strong id="liveCorrectCount">0</strong>
+              </span>
+              <span class="score-chip score-chip-bad" title="Noto‘g‘ri javoblar">
+                <span aria-hidden="true">✕</span> <strong id="liveWrongCount">0</strong>
+              </span>
+            </div>
+
+            <button type="button" id="finishEarlyBtn" class="btn btn-secondary btn-sm">Yakunlash</button>
+          </div>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="quiz-progress-row">
+          <span id="quizProgressLabel" class="quiz-progress-label">1 / 85 savol</span>
+          <span id="quizAnsweredLabel" class="quiz-answered-label">Javob berilgan: 0 / 85</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="quizProgressBarWrap">
+          <div id="quizProgressBar" class="progress-fill" style="width: 0%;"></div>
+        </div>
+
+        <!-- Collapsible Navigator Drawer -->
+        <div class="nav-panel-wrap">
+          <button type="button" id="toggleNavPanelBtn" class="nav-toggle-bar" aria-expanded="false" aria-controls="questionNavGrid">
+            <span class="nav-toggle-left">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+              <span>Savollar navigatsiyasi</span>
+              <span id="navRangeBadge" class="nav-range-badge">1–85</span>
+            </span>
+            <svg id="navChevron" class="icon chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+          </button>
+
+          <div id="navPanelBody" class="nav-panel-body hidden">
+            <div class="nav-legend" id="navLegend"></div>
+            <div id="questionNavGrid" class="question-nav-grid" role="navigation" aria-label="Savollar ro‘yxati"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Question Card -->
+      <article class="question-card" id="questionCard">
+        <div class="question-card-top">
+          <div class="question-number-group">
+            <span id="questionOrderBadge" class="q-badge">Savol #1</span>
+            <span id="questionOriginalId" class="q-id-pill">Baza №1</span>
+          </div>
+          <span id="questionSectionPill" class="q-section-pill">Язык и фонетика</span>
+        </div>
+
+        <h3 id="questionText" class="question-text" lang="ru"></h3>
+
+        <!-- Optional Translation Trigger (Practice & Mistakes only; hidden in Exam) -->
+        <div id="preTranslationWrap" class="pre-translation-wrap hidden">
+          <button type="button" id="toggleTranslationBtn" class="btn-translate" aria-expanded="false" aria-controls="preTranslationBox">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+            <span id="toggleTranslationText">Tarjimani ko‘rish</span>
+            <kbd class="kbd-hint">T</kbd>
+          </button>
+          <div id="preTranslationBox" class="pre-translation-box hidden">
+            <span class="mini-label">Savol tarjimasi:</span>
+            <p id="preTranslationContent" class="pre-translation-text"></p>
+          </div>
+        </div>
+
+        <!-- Shuffled A/B/C/D Options -->
+        <div id="optionsList" class="options-list" role="group" aria-label="Javob variantlari"></div>
+
+        <!-- Immediate Uzbek Explanation Box (Practice & Mistakes after answer) -->
+        <div id="explanationPanel" class="explanation-panel hidden" aria-live="polite">
+          <div class="explanation-status-bar">
+            <div class="status-left">
+              <span id="explanationStatusIcon" class="status-dot" aria-hidden="true"></span>
+              <strong id="explanationStatusTitle" class="status-title">To‘g‘ri javob!</strong>
+              <span id="mistakeClearedBadge" class="cleared-badge hidden">Xatolar ro‘yxatidan chiqarildi ✓</span>
+            </div>
+          </div>
+
+          <div class="topic-tags">
+            <span class="topic-tag">
+              <span class="topic-tag-label">Bo‘lim:</span>
+              <span id="expSectionName" lang="ru"></span>
+            </span>
+            <span class="topic-tag">
+              <span class="topic-tag-label">Asl mavzu:</span>
+              <span id="expOriginalTopic" lang="ru"></span>
+            </span>
+          </div>
+
+          <div class="explanation-blocks">
+            <div class="exp-block exp-block-translation">
+              <div class="exp-block-head">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+                <span>Savol tarjimasi</span>
+              </div>
+              <p id="expTranslationText" class="exp-block-text"></p>
+            </div>
+
+            <div class="exp-block exp-block-detail">
+              <div class="exp-block-head">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                <span>Tushuntirish</span>
+              </div>
+              <p id="expExplanationText" class="exp-block-text"></p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Bottom Quiz Navigation Controls -->
+      <div class="quiz-footer-bar">
+        <button type="button" id="prevQuestionBtn" class="btn btn-secondary">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          <span>Oldingi</span>
+        </button>
+
+        <div class="keyboard-legend" aria-hidden="true">
+          <span><kbd>1</kbd>–<kbd>4</kbd> variant</span>
+          <span><kbd>Enter</kbd> keyingi</span>
+          <span><kbd>←</kbd><kbd>→</kbd> o‘tish</span>
+        </div>
+
+        <button type="button" id="nextQuestionBtn" class="btn btn-primary">
+          <span id="nextBtnText">Keyingi savol</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Results View (Exam / Session Summary + Expandable Review) -->
+    <section id="resultsView" class="container quiz-container hidden">
+      <div class="results-hero-card">
+        <div class="score-ring-wrap" aria-hidden="true">
+          <svg class="score-ring" viewBox="0 0 120 120">
+            <circle class="score-ring-bg" cx="60" cy="60" r="52"></circle>
+            <circle id="scoreRingFill" class="score-ring-fill" cx="60" cy="60" r="52" stroke-dasharray="326.73" stroke-dashoffset="326.73"></circle>
+          </svg>
+          <div class="score-ring-center">
+            <strong id="resultPercentText" class="ring-percent">0%</strong>
+            <span class="ring-label">Natija</span>
+          </div>
+        </div>
+
+        <div class="results-summary-info">
+          <span id="resultModeBadge" class="pill pill-primary">Imtihon natijasi</span>
+          <h2 id="resultVerdict" class="result-verdict">Ajoyib natija!</h2>
+          <p id="resultSubtext" class="result-subtext"></p>
+
+          <div class="result-metrics">
+            <div class="metric-pill metric-ok">
+              <span>To‘g‘ri</span>
+              <strong id="resCorrect">0</strong>
+            </div>
+            <div class="metric-pill metric-bad">
+              <span>Xato</span>
+              <strong id="resWrong">0</strong>
+            </div>
+            <div class="metric-pill metric-muted" id="resSkippedWrap">
+              <span>Javobsiz</span>
+              <strong id="resSkipped">0</strong>
+            </div>
+            <div class="metric-pill metric-time hidden" id="resTimeWrap">
+              <span>Vaqt</span>
+              <strong id="resTime">00:00</strong>
+            </div>
+          </div>
+
+          <div class="result-actions">
+            <button type="button" id="resultRetryWrongBtn" class="btn btn-danger hidden">Xatolarni qayta yechish</button>
+            <button type="button" id="resultRestartBtn" class="btn btn-primary">Qayta boshlash</button>
+            <button type="button" id="resultHomeBtn" class="btn btn-secondary">Bosh sahifa</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review Section with Filter + Expandable List -->
+      <section class="review-section" aria-labelledby="reviewHeading">
+        <div class="review-toolbar">
+          <div>
+            <h3 id="reviewHeading" class="block-title">Savollar tahlili va o‘zbekcha izoh</h3>
+            <p class="block-sub">Har bir savol ustiga bosib tarjima va tushuntirishni ko‘ring</p>
+          </div>
+
+          <div class="review-controls">
+            <div class="filter-pills" id="reviewFilterGroup" role="tablist" aria-label="Savollarni saralash">
+              <button type="button" class="filter-pill active" data-filter="all">Barchasi</button>
+              <button type="button" class="filter-pill" data-filter="wrong">Xatolar</button>
+              <button type="button" class="filter-pill" data-filter="correct">To‘g‘rilar</button>
+            </div>
+            <button type="button" id="toggleAllReviewBtn" class="btn btn-ghost btn-sm">Barchasini ochish</button>
+          </div>
+        </div>
+
+        <div id="reviewList" class="review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Accessible In-App Confirmation Modal -->
+  <div id="confirmModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalBody">
+    <div class="modal-card">
+      <h3 id="modalTitle" class="modal-title">Tasdiqlash</h3>
+      <p id="modalBody" class="modal-body"></p>
+      <div class="modal-actions">
+        <button type="button" id="modalCancelBtn" class="btn btn-secondary">Bekor qilish</button>
+        <button type="button" id="modalConfirmBtn" class="btn btn-primary">Tasdiqlash</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
