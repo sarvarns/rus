@@ -10,7 +10,7 @@ Rus tili yakuniy imtihoni uchun `rus_tili_85_test_qiyin.json` bazasi asosida ish
   - **Imtihon rejimi (Sessiya):** Tasodifiy 20 / 25 / 30 / 50 ta savol, taymer, yakuniy ball va foiz hamda har bir savol uchun ochiladigan tahlil ro‘yxati.
   - **Xatolar ustida ishlash:** Oldin xato javob berilgan savollarni alohida takrorlash (to‘g‘ri topilganda ro‘yxatdan avtomatik chiqariladi).
 - **Variantlarni aralashtirish (Shuffle):** Har safar A, B, C, D variantlarining matni tasodifiy tartibda chiqadi va to‘g‘riligi matn bo‘yicha tekshiriladi.
-- **Mobile-first va qulaylik:** Tungi/kunduzgi rejim (Dark/Light mode), `localStorage` statistika, 1–85 savollar navigatsiya paneli va klaviatura boshqaruvi (`1`–`4`, `Enter`, `←`/`→`, `T`).
+- **Mobile-first va qulaylik:** Zamonaviy tungi rejim (Dark-only UI), `localStorage` statistika, 1–85 savollar navigatsiya paneli va klaviatura boshqaruvi (`1`–`4`, `Enter`, `←`/`→`, `T`).
 
 ## Loyiha tuzilmasi
 
