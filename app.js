@@ -3,7 +3,6 @@
 (() => {
   const DATA_URL = './rus_tili_85_test_qiyin.json';
   const STORAGE_KEY = 'rus_tili_85_progress_v1';
-  const THEME_KEY = 'rus_tili_theme';
   const OPTION_LABELS = ['A', 'B', 'C', 'D'];
   const SECONDS_PER_EXAM_QUESTION = 60;
 
@@ -29,7 +28,6 @@
     // Topbar
     brandBtn: document.getElementById('brandBtn'),
     homeNavBtn: document.getElementById('homeNavBtn'),
-    themeToggleBtn: document.getElementById('themeToggleBtn'),
 
     // Views
     loadingView: document.getElementById('loadingView'),
@@ -227,18 +225,6 @@
     els.resultsView.classList.toggle('hidden', viewName !== 'results');
     els.homeNavBtn.classList.toggle('hidden', viewName === 'dashboard' || viewName === 'loading' || viewName === 'error');
     window.scrollTo({ top: 0, behavior: 'instant' });
-  }
-
-  // =========================================================================
-  // Theme Handling
-  // =========================================================================
-  function toggleTheme() {
-    const current = document.documentElement.getAttribute('data-theme') || 'light';
-    const next = current === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    try {
-      localStorage.setItem(THEME_KEY, next);
-    } catch {}
   }
 
   // =========================================================================
@@ -468,7 +454,7 @@
       const track = document.createElement('div');
       track.className = 'progress-track';
       const fill = document.createElement('div');
-      fill.className = 'progress-fill';
+      fill.className = `progress-fill${pct === 100 ? ' is-complete' : ''}`;
       fill.style.width = `${pct}%`;
       track.appendChild(fill);
 
@@ -1388,7 +1374,7 @@
     if (key === 'Enter') {
       const activeEl = document.activeElement;
       const isControlBtn = activeEl && activeEl.matches &&
-        activeEl.matches('#prevQuestionBtn, #toggleNavPanelBtn, .q-nav-btn, #themeToggleBtn, #homeNavBtn, #brandBtn, #toggleTranslationBtn, #finishEarlyBtn');
+        activeEl.matches('#prevQuestionBtn, #toggleNavPanelBtn, .q-nav-btn, #homeNavBtn, #brandBtn, #toggleTranslationBtn, #finishEarlyBtn');
       if (isControlBtn) return;
       event.preventDefault();
       handleNextOrFinish();
@@ -1426,7 +1412,6 @@
   // Event Binding
   // =========================================================================
   function bindEvents() {
-    els.themeToggleBtn.addEventListener('click', toggleTheme);
     els.brandBtn.addEventListener('click', requestReturnHome);
     els.homeNavBtn.addEventListener('click', requestReturnHome);
 
